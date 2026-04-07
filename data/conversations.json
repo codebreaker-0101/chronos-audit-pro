@@ -1,0 +1,2002 @@
+[
+  {
+    "query_id": "Q0",
+    "retrieved_articles": [
+      {
+        "id": "A2",
+        "score": 0.86
+      },
+      {
+        "id": "A1",
+        "score": 0.74
+      },
+      {
+        "id": "A6",
+        "score": 0.52
+      }
+    ],
+    "top1_article": "A2",
+    "response": "Use GST invoice creation steps.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q1",
+    "retrieved_articles": [
+      {
+        "id": "A2",
+        "score": 0.82
+      },
+      {
+        "id": "A23",
+        "score": 0.70
+      },
+      {
+        "id": "A7",
+        "score": 0.50
+      }
+    ],
+    "top1_article": "A2",
+    "response": "Follow GST invoice process.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q2",
+    "retrieved_articles": [
+      {
+        "id": "A7",
+        "score": 0.84
+      },
+      {
+        "id": "A6",
+        "score": 0.72
+      },
+      {
+        "id": "A12",
+        "score": 0.51
+      }
+    ],
+    "top1_article": "A7",
+    "response": "Update inventory stock.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q3",
+    "retrieved_articles": [
+      {
+        "id": "A12",
+        "score": 0.87
+      },
+      {
+        "id": "A11",
+        "score": 0.75
+      },
+      {
+        "id": "A16",
+        "score": 0.54
+      }
+    ],
+    "top1_article": "A12",
+    "response": "Process payroll.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q4",
+    "retrieved_articles": [
+      {
+        "id": "A17",
+        "score": 0.85
+      },
+      {
+        "id": "A16",
+        "score": 0.72
+      },
+      {
+        "id": "A11",
+        "score": 0.50
+      }
+    ],
+    "top1_article": "A17",
+    "response": "Process vendor payment.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q5",
+    "retrieved_articles": [
+      {
+        "id": "A1",
+        "score": 0.65
+      },
+      {
+        "id": "A2",
+        "score": 0.63
+      },
+      {
+        "id": "A24",
+        "score": 0.60
+      }
+    ],
+    "top1_article": "A1",
+    "response": "Use old GST method.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q6",
+    "retrieved_articles": [
+      {
+        "id": "A6",
+        "score": 0.64
+      },
+      {
+        "id": "A7",
+        "score": 0.62
+      },
+      {
+        "id": "A26",
+        "score": 0.58
+      }
+    ],
+    "top1_article": "A6",
+    "response": "Manual inventory update.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q7",
+    "retrieved_articles": [
+      {
+        "id": "A7",
+        "score": 0.80
+      },
+      {
+        "id": "A8",
+        "score": 0.70
+      },
+      {
+        "id": "A12",
+        "score": 0.52
+      }
+    ],
+    "top1_article": "A7",
+    "response": "Inventory update.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q8",
+    "retrieved_articles": [
+      {
+        "id": "A18",
+        "score": 0.83
+      },
+      {
+        "id": "A17",
+        "score": 0.70
+      },
+      {
+        "id": "A7",
+        "score": 0.51
+      }
+    ],
+    "top1_article": "A18",
+    "response": "Vendor history.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q9",
+    "retrieved_articles": [
+      {
+        "id": "A4",
+        "score": 0.82
+      },
+      {
+        "id": "A2",
+        "score": 0.70
+      },
+      {
+        "id": "A11",
+        "score": 0.53
+      }
+    ],
+    "top1_article": "A4",
+    "response": "Edit invoice.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q10",
+    "retrieved_articles": [
+      {
+        "id": "A1",
+        "score": 0.66
+      },
+      {
+        "id": "A2",
+        "score": 0.65
+      },
+      {
+        "id": "A24",
+        "score": 0.62
+      }
+    ],
+    "top1_article": "A1",
+    "response": "Old method.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q11",
+    "retrieved_articles": [
+      {
+        "id": "A21",
+        "score": 0.78
+      },
+      {
+        "id": "A2",
+        "score": 0.74
+      },
+      {
+        "id": "A6",
+        "score": 0.50
+      }
+    ],
+    "top1_article": "A21",
+    "response": "GST rules updated.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q12",
+    "retrieved_articles": [
+      {
+        "id": "A2",
+        "score": 0.70
+      },
+      {
+        "id": "A1",
+        "score": 0.68
+      },
+      {
+        "id": "A21",
+        "score": 0.65
+      }
+    ],
+    "top1_article": "A2",
+    "response": "GST rules.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q13",
+    "retrieved_articles": [
+      {
+        "id": "A11",
+        "score": 0.68
+      },
+      {
+        "id": "A12",
+        "score": 0.66
+      },
+      {
+        "id": "A33",
+        "score": 0.60
+      }
+    ],
+    "top1_article": "A11",
+    "response": "Old payroll.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q14",
+    "retrieved_articles": [
+      {
+        "id": "A6",
+        "score": 0.67
+      },
+      {
+        "id": "A7",
+        "score": 0.65
+      },
+      {
+        "id": "A26",
+        "score": 0.60
+      }
+    ],
+    "top1_article": "A6",
+    "response": "Old inventory.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q15",
+    "retrieved_articles": [
+      {
+        "id": "A16",
+        "score": 0.66
+      },
+      {
+        "id": "A17",
+        "score": 0.64
+      },
+      {
+        "id": "A36",
+        "score": 0.60
+      }
+    ],
+    "top1_article": "A16",
+    "response": "Old vendor.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q16",
+    "retrieved_articles": [
+      {
+        "id": "A1",
+        "score": 0.64
+      },
+      {
+        "id": "A2",
+        "score": 0.63
+      },
+      {
+        "id": "A24",
+        "score": 0.61
+      }
+    ],
+    "top1_article": "A1",
+    "response": "Deprecated method.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q17",
+    "retrieved_articles": [
+      {
+        "id": "A21",
+        "score": 0.79
+      },
+      {
+        "id": "A2",
+        "score": 0.75
+      },
+      {
+        "id": "A5",
+        "score": 0.52
+      }
+    ],
+    "top1_article": "A21",
+    "response": "GST compliance.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q18",
+    "retrieved_articles": [
+      {
+        "id": "A15",
+        "score": 0.78
+      },
+      {
+        "id": "A12",
+        "score": 0.74
+      },
+      {
+        "id": "A6",
+        "score": 0.50
+      }
+    ],
+    "top1_article": "A15",
+    "response": "Payroll update.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q19",
+    "retrieved_articles": [
+      {
+        "id": "A2",
+        "score": 0.72
+      },
+      {
+        "id": "A21",
+        "score": 0.70
+      },
+      {
+        "id": "A1",
+        "score": 0.68
+      }
+    ],
+    "top1_article": "A2",
+    "response": "GST rates.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q20",
+    "retrieved_articles": [
+      {
+        "id": "A6",
+        "score": 0.65
+      },
+      {
+        "id": "A7",
+        "score": 0.64
+      },
+      {
+        "id": "A27",
+        "score": 0.60
+      }
+    ],
+    "top1_article": "A6",
+    "response": "Stock issue.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q21",
+    "retrieved_articles": [
+      {
+        "id": "A1",
+        "score": 0.75
+      },
+      {
+        "id": "A2",
+        "score": 0.74
+      },
+      {
+        "id": "A25",
+        "score": 0.72
+      }
+    ],
+    "top1_article": "A1",
+    "response": "Wrong GST.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q22",
+    "retrieved_articles": [
+      {
+        "id": "A11",
+        "score": 0.74
+      },
+      {
+        "id": "A12",
+        "score": 0.72
+      },
+      {
+        "id": "A32",
+        "score": 0.70
+      }
+    ],
+    "top1_article": "A11",
+    "response": "Wrong payroll.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q23",
+    "retrieved_articles": [
+      {
+        "id": "A16",
+        "score": 0.73
+      },
+      {
+        "id": "A17",
+        "score": 0.71
+      },
+      {
+        "id": "A37",
+        "score": 0.69
+      }
+    ],
+    "top1_article": "A16",
+    "response": "Vendor issue.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q24",
+    "retrieved_articles": [
+      {
+        "id": "A2",
+        "score": 0.72
+      },
+      {
+        "id": "A24",
+        "score": 0.71
+      },
+      {
+        "id": "A1",
+        "score": 0.70
+      }
+    ],
+    "top1_article": "A2",
+    "response": "Duplicate methods.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q25",
+    "retrieved_articles": [
+      {
+        "id": "A27",
+        "score": 0.78
+      },
+      {
+        "id": "A7",
+        "score": 0.74
+      },
+      {
+        "id": "A6",
+        "score": 0.70
+      }
+    ],
+    "top1_article": "A27",
+    "response": "Fix duplicates.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q26",
+    "retrieved_articles": [
+      {
+        "id": "A1",
+        "score": 0.73
+      },
+      {
+        "id": "A24",
+        "score": 0.71
+      },
+      {
+        "id": "A2",
+        "score": 0.70
+      }
+    ],
+    "top1_article": "A1",
+    "response": "Format mismatch.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q27",
+    "retrieved_articles": [
+      {
+        "id": "A11",
+        "score": 0.72
+      },
+      {
+        "id": "A12",
+        "score": 0.70
+      },
+      {
+        "id": "A32",
+        "score": 0.68
+      }
+    ],
+    "top1_article": "A11",
+    "response": "Conflict payroll.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q28",
+    "retrieved_articles": [
+      {
+        "id": "A6",
+        "score": 0.70
+      },
+      {
+        "id": "A7",
+        "score": 0.68
+      },
+      {
+        "id": "A30",
+        "score": 0.66
+      }
+    ],
+    "top1_article": "A6",
+    "response": "Inventory mismatch.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q29",
+    "retrieved_articles": [
+      {
+        "id": "A16",
+        "score": 0.71
+      },
+      {
+        "id": "A17",
+        "score": 0.70
+      },
+      {
+        "id": "A37",
+        "score": 0.68
+      }
+    ],
+    "top1_article": "A16",
+    "response": "Vendor mismatch.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q30",
+    "retrieved_articles": [
+      {
+        "id": "A41",
+        "score": 0.60
+      },
+      {
+        "id": "A2",
+        "score": 0.58
+      },
+      {
+        "id": "A24",
+        "score": 0.55
+      }
+    ],
+    "top1_article": "A41",
+    "response": "Bulk invoice.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q31",
+    "retrieved_articles": [
+      {
+        "id": "A46",
+        "score": 0.80
+      },
+      {
+        "id": "A7",
+        "score": 0.74
+      },
+      {
+        "id": "A6",
+        "score": 0.70
+      }
+    ],
+    "top1_article": "A46",
+    "response": "Bulk inventory.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q32",
+    "retrieved_articles": [
+      {
+        "id": "A77",
+        "score": 0.58
+      },
+      {
+        "id": "A12",
+        "score": 0.55
+      },
+      {
+        "id": "A31",
+        "score": 0.52
+      }
+    ],
+    "top1_article": "A77",
+    "response": "Integration.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q33",
+    "retrieved_articles": [
+      {
+        "id": "A56",
+        "score": 0.62
+      },
+      {
+        "id": "A17",
+        "score": 0.60
+      },
+      {
+        "id": "A36",
+        "score": 0.58
+      }
+    ],
+    "top1_article": "A56",
+    "response": "Auto vendor.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q34",
+    "retrieved_articles": [
+      {
+        "id": "A22",
+        "score": 0.78
+      },
+      {
+        "id": "A41",
+        "score": 0.74
+      },
+      {
+        "id": "A2",
+        "score": 0.70
+      }
+    ],
+    "top1_article": "A22",
+    "response": "Export GST.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q35",
+    "retrieved_articles": [
+      {
+        "id": "A76",
+        "score": 0.57
+      },
+      {
+        "id": "A46",
+        "score": 0.55
+      },
+      {
+        "id": "A7",
+        "score": 0.52
+      }
+    ],
+    "top1_article": "A76",
+    "response": "API inventory.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q36",
+    "retrieved_articles": [
+      {
+        "id": "A75",
+        "score": 0.58
+      },
+      {
+        "id": "A21",
+        "score": 0.55
+      },
+      {
+        "id": "A2",
+        "score": 0.52
+      }
+    ],
+    "top1_article": "A75",
+    "response": "Integration.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q37",
+    "retrieved_articles": [
+      {
+        "id": "A51",
+        "score": 0.60
+      },
+      {
+        "id": "A12",
+        "score": 0.58
+      },
+      {
+        "id": "A31",
+        "score": 0.55
+      }
+    ],
+    "top1_article": "A51",
+    "response": "Auto payroll.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q38",
+    "retrieved_articles": [
+      {
+        "id": "A36",
+        "score": 0.80
+      },
+      {
+        "id": "A40",
+        "score": 0.75
+      },
+      {
+        "id": "A17",
+        "score": 0.70
+      }
+    ],
+    "top1_article": "A36",
+    "response": "Vendor report.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q39",
+    "retrieved_articles": [
+      {
+        "id": "A62",
+        "score": 0.78
+      },
+      {
+        "id": "A26",
+        "score": 0.75
+      },
+      {
+        "id": "A7",
+        "score": 0.70
+      }
+    ],
+    "top1_article": "A62",
+    "response": "Dashboard.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q40",
+    "retrieved_articles": [
+      {
+        "id": "A5",
+        "score": 0.83
+      },
+      {
+        "id": "A4",
+        "score": 0.70
+      },
+      {
+        "id": "A2",
+        "score": 0.65
+      }
+    ],
+    "top1_article": "A5",
+    "response": "Delete invoice.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q41",
+    "retrieved_articles": [
+      {
+        "id": "A10",
+        "score": 0.82
+      },
+      {
+        "id": "A26",
+        "score": 0.74
+      },
+      {
+        "id": "A6",
+        "score": 0.60
+      }
+    ],
+    "top1_article": "A10",
+    "response": "Check stock.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q42",
+    "retrieved_articles": [
+      {
+        "id": "A13",
+        "score": 0.84
+      },
+      {
+        "id": "A12",
+        "score": 0.76
+      },
+      {
+        "id": "A11",
+        "score": 0.70
+      }
+    ],
+    "top1_article": "A13",
+    "response": "Generate payslip.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q43",
+    "retrieved_articles": [
+      {
+        "id": "A19",
+        "score": 0.83
+      },
+      {
+        "id": "A18",
+        "score": 0.75
+      },
+      {
+        "id": "A17",
+        "score": 0.70
+      }
+    ],
+    "top1_article": "A19",
+    "response": "Vendor details.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q44",
+    "retrieved_articles": [
+      {
+        "id": "A21",
+        "score": 0.82
+      },
+      {
+        "id": "A2",
+        "score": 0.75
+      },
+      {
+        "id": "A1",
+        "score": 0.70
+      }
+    ],
+    "top1_article": "A21",
+    "response": "Update GST rate.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q45",
+    "retrieved_articles": [
+      {
+        "id": "A51",
+        "score": 0.78
+      },
+      {
+        "id": "A12",
+        "score": 0.75
+      },
+      {
+        "id": "A31",
+        "score": 0.70
+      }
+    ],
+    "top1_article": "A51",
+    "response": "Recurring payroll.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q46",
+    "retrieved_articles": [
+      {
+        "id": "A20",
+        "score": 0.80
+      },
+      {
+        "id": "A36",
+        "score": 0.75
+      },
+      {
+        "id": "A17",
+        "score": 0.70
+      }
+    ],
+    "top1_article": "A20",
+    "response": "Reconcile vendor.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q47",
+    "retrieved_articles": [
+      {
+        "id": "A4",
+        "score": 0.81
+      },
+      {
+        "id": "A2",
+        "score": 0.75
+      },
+      {
+        "id": "A1",
+        "score": 0.70
+      }
+    ],
+    "top1_article": "A4",
+    "response": "Search invoices.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q48",
+    "retrieved_articles": [
+      {
+        "id": "A50",
+        "score": 0.80
+      },
+      {
+        "id": "A7",
+        "score": 0.75
+      },
+      {
+        "id": "A6",
+        "score": 0.70
+      }
+    ],
+    "top1_article": "A50",
+    "response": "Reset inventory.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q49",
+    "retrieved_articles": [
+      {
+        "id": "A40",
+        "score": 0.82
+      },
+      {
+        "id": "A17",
+        "score": 0.75
+      },
+      {
+        "id": "A16",
+        "score": 0.70
+      }
+    ],
+    "top1_article": "A40",
+    "response": "Cancel vendor payment.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q50",
+    "retrieved_articles": [
+      {
+        "id": "A1",
+        "score": 0.66
+      },
+      {
+        "id": "A3",
+        "score": 0.65
+      },
+      {
+        "id": "A2",
+        "score": 0.64
+      }
+    ],
+    "top1_article": "A1",
+    "response": "Old GST.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q51",
+    "retrieved_articles": [
+      {
+        "id": "A1",
+        "score": 0.68
+      },
+      {
+        "id": "A2",
+        "score": 0.66
+      },
+      {
+        "id": "A21",
+        "score": 0.65
+      }
+    ],
+    "top1_article": "A1",
+    "response": "Deprecated.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q52",
+    "retrieved_articles": [
+      {
+        "id": "A11",
+        "score": 0.67
+      },
+      {
+        "id": "A12",
+        "score": 0.65
+      },
+      {
+        "id": "A15",
+        "score": 0.64
+      }
+    ],
+    "top1_article": "A11",
+    "response": "Old payroll.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q53",
+    "retrieved_articles": [
+      {
+        "id": "A6",
+        "score": 0.66
+      },
+      {
+        "id": "A7",
+        "score": 0.65
+      },
+      {
+        "id": "A10",
+        "score": 0.64
+      }
+    ],
+    "top1_article": "A6",
+    "response": "Old inventory.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q54",
+    "retrieved_articles": [
+      {
+        "id": "A16",
+        "score": 0.66
+      },
+      {
+        "id": "A17",
+        "score": 0.65
+      },
+      {
+        "id": "A18",
+        "score": 0.64
+      }
+    ],
+    "top1_article": "A16",
+    "response": "Old vendor.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q55",
+    "retrieved_articles": [
+      {
+        "id": "A21",
+        "score": 0.79
+      },
+      {
+        "id": "A2",
+        "score": 0.75
+      },
+      {
+        "id": "A5",
+        "score": 0.70
+      }
+    ],
+    "top1_article": "A21",
+    "response": "GST compliance.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q56",
+    "retrieved_articles": [
+      {
+        "id": "A2",
+        "score": 0.72
+      },
+      {
+        "id": "A24",
+        "score": 0.70
+      },
+      {
+        "id": "A1",
+        "score": 0.68
+      }
+    ],
+    "top1_article": "A2",
+    "response": "Invoice approval.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q57",
+    "retrieved_articles": [
+      {
+        "id": "A34",
+        "score": 0.80
+      },
+      {
+        "id": "A12",
+        "score": 0.75
+      },
+      {
+        "id": "A11",
+        "score": 0.70
+      }
+    ],
+    "top1_article": "A34",
+    "response": "Payroll UI.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q58",
+    "retrieved_articles": [
+      {
+        "id": "A30",
+        "score": 0.66
+      },
+      {
+        "id": "A7",
+        "score": 0.65
+      },
+      {
+        "id": "A28",
+        "score": 0.64
+      }
+    ],
+    "top1_article": "A30",
+    "response": "Old tracking.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q59",
+    "retrieved_articles": [
+      {
+        "id": "A16",
+        "score": 0.65
+      },
+      {
+        "id": "A17",
+        "score": 0.64
+      },
+      {
+        "id": "A36",
+        "score": 0.63
+      }
+    ],
+    "top1_article": "A16",
+    "response": "Old vendor flow.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q60",
+    "retrieved_articles": [
+      {
+        "id": "A2",
+        "score": 0.73
+      },
+      {
+        "id": "A24",
+        "score": 0.72
+      },
+      {
+        "id": "A25",
+        "score": 0.70
+      }
+    ],
+    "top1_article": "A2",
+    "response": "Invoice fix.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q61",
+    "retrieved_articles": [
+      {
+        "id": "A6",
+        "score": 0.72
+      },
+      {
+        "id": "A7",
+        "score": 0.70
+      },
+      {
+        "id": "A28",
+        "score": 0.68
+      }
+    ],
+    "top1_article": "A6",
+    "response": "Stock mismatch.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q62",
+    "retrieved_articles": [
+      {
+        "id": "A11",
+        "score": 0.72
+      },
+      {
+        "id": "A12",
+        "score": 0.70
+      },
+      {
+        "id": "A33",
+        "score": 0.68
+      }
+    ],
+    "top1_article": "A11",
+    "response": "Payroll error.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q63",
+    "retrieved_articles": [
+      {
+        "id": "A16",
+        "score": 0.72
+      },
+      {
+        "id": "A17",
+        "score": 0.70
+      },
+      {
+        "id": "A37",
+        "score": 0.68
+      }
+    ],
+    "top1_article": "A16",
+    "response": "Duplicate vendor.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q64",
+    "retrieved_articles": [
+      {
+        "id": "A1",
+        "score": 0.72
+      },
+      {
+        "id": "A2",
+        "score": 0.70
+      },
+      {
+        "id": "A24",
+        "score": 0.68
+      }
+    ],
+    "top1_article": "A1",
+    "response": "GST mismatch.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q65",
+    "retrieved_articles": [
+      {
+        "id": "A6",
+        "score": 0.70
+      },
+      {
+        "id": "A7",
+        "score": 0.68
+      },
+      {
+        "id": "A30",
+        "score": 0.66
+      }
+    ],
+    "top1_article": "A6",
+    "response": "Negative stock.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q66",
+    "retrieved_articles": [
+      {
+        "id": "A11",
+        "score": 0.70
+      },
+      {
+        "id": "A12",
+        "score": 0.68
+      },
+      {
+        "id": "A31",
+        "score": 0.66
+      }
+    ],
+    "top1_article": "A11",
+    "response": "Payroll mismatch.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q67",
+    "retrieved_articles": [
+      {
+        "id": "A16",
+        "score": 0.70
+      },
+      {
+        "id": "A17",
+        "score": 0.68
+      },
+      {
+        "id": "A36",
+        "score": 0.66
+      }
+    ],
+    "top1_article": "A16",
+    "response": "Pending vendor.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q68",
+    "retrieved_articles": [
+      {
+        "id": "A2",
+        "score": 0.72
+      },
+      {
+        "id": "A24",
+        "score": 0.70
+      },
+      {
+        "id": "A25",
+        "score": 0.68
+      }
+    ],
+    "top1_article": "A2",
+    "response": "Invoice mismatch.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q69",
+    "retrieved_articles": [
+      {
+        "id": "A1",
+        "score": 0.71
+      },
+      {
+        "id": "A24",
+        "score": 0.70
+      },
+      {
+        "id": "A2",
+        "score": 0.68
+      }
+    ],
+    "top1_article": "A1",
+    "response": "Multiple formats.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q70",
+    "retrieved_articles": [
+      {
+        "id": "A75",
+        "score": 0.58
+      },
+      {
+        "id": "A2",
+        "score": 0.55
+      },
+      {
+        "id": "A41",
+        "score": 0.52
+      }
+    ],
+    "top1_article": "A75",
+    "response": "GST API.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q71",
+    "retrieved_articles": [
+      {
+        "id": "A56",
+        "score": 0.60
+      },
+      {
+        "id": "A17",
+        "score": 0.58
+      },
+      {
+        "id": "A40",
+        "score": 0.55
+      }
+    ],
+    "top1_article": "A56",
+    "response": "Auto vendor.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q72",
+    "retrieved_articles": [
+      {
+        "id": "A31",
+        "score": 0.78
+      },
+      {
+        "id": "A51",
+        "score": 0.75
+      },
+      {
+        "id": "A12",
+        "score": 0.70
+      }
+    ],
+    "top1_article": "A31",
+    "response": "Payroll report.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q73",
+    "retrieved_articles": [
+      {
+        "id": "A72",
+        "score": 0.57
+      },
+      {
+        "id": "A26",
+        "score": 0.55
+      },
+      {
+        "id": "A7",
+        "score": 0.52
+      }
+    ],
+    "top1_article": "A72",
+    "response": "Prediction.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q74",
+    "retrieved_articles": [
+      {
+        "id": "A74",
+        "score": 0.58
+      },
+      {
+        "id": "A17",
+        "score": 0.55
+      },
+      {
+        "id": "A36",
+        "score": 0.52
+      }
+    ],
+    "top1_article": "A74",
+    "response": "Reminder.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q75",
+    "retrieved_articles": [
+      {
+        "id": "A75",
+        "score": 0.60
+      },
+      {
+        "id": "A21",
+        "score": 0.58
+      },
+      {
+        "id": "A2",
+        "score": 0.55
+      }
+    ],
+    "top1_article": "A75",
+    "response": "ERP integration.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q76",
+    "retrieved_articles": [
+      {
+        "id": "A76",
+        "score": 0.60
+      },
+      {
+        "id": "A46",
+        "score": 0.58
+      },
+      {
+        "id": "A7",
+        "score": 0.55
+      }
+    ],
+    "top1_article": "A76",
+    "response": "Audit.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q77",
+    "retrieved_articles": [
+      {
+        "id": "A51",
+        "score": 0.78
+      },
+      {
+        "id": "A12",
+        "score": 0.75
+      },
+      {
+        "id": "A31",
+        "score": 0.70
+      }
+    ],
+    "top1_article": "A51",
+    "response": "Bulk payroll.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q78",
+    "retrieved_articles": [
+      {
+        "id": "A58",
+        "score": 0.80
+      },
+      {
+        "id": "A36",
+        "score": 0.75
+      },
+      {
+        "id": "A17",
+        "score": 0.70
+      }
+    ],
+    "top1_article": "A58",
+    "response": "Export vendor.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q79",
+    "retrieved_articles": [
+      {
+        "id": "A44",
+        "score": 0.82
+      },
+      {
+        "id": "A42",
+        "score": 0.75
+      },
+      {
+        "id": "A2",
+        "score": 0.70
+      }
+    ],
+    "top1_article": "A44",
+    "response": "Customize GST.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q80",
+    "retrieved_articles": [
+      {
+        "id": "A2",
+        "score": 0.76
+      },
+      {
+        "id": "A24",
+        "score": 0.72
+      },
+      {
+        "id": "A1",
+        "score": 0.68
+      }
+    ],
+    "top1_article": "A2",
+    "response": "Quick invoice.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q81",
+    "retrieved_articles": [
+      {
+        "id": "A7",
+        "score": 0.78
+      },
+      {
+        "id": "A6",
+        "score": 0.72
+      },
+      {
+        "id": "A30",
+        "score": 0.65
+      }
+    ],
+    "top1_article": "A7",
+    "response": "Update stock.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q82",
+    "retrieved_articles": [
+      {
+        "id": "A12",
+        "score": 0.80
+      },
+      {
+        "id": "A11",
+        "score": 0.74
+      },
+      {
+        "id": "A31",
+        "score": 0.70
+      }
+    ],
+    "top1_article": "A12",
+    "response": "Run payroll.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q83",
+    "retrieved_articles": [
+      {
+        "id": "A17",
+        "score": 0.82
+      },
+      {
+        "id": "A16",
+        "score": 0.75
+      },
+      {
+        "id": "A40",
+        "score": 0.70
+      }
+    ],
+    "top1_article": "A17",
+    "response": "Pay vendor.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q84",
+    "retrieved_articles": [
+      {
+        "id": "A22",
+        "score": 0.80
+      },
+      {
+        "id": "A21",
+        "score": 0.75
+      },
+      {
+        "id": "A2",
+        "score": 0.70
+      }
+    ],
+    "top1_article": "A22",
+    "response": "GST report.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q85",
+    "retrieved_articles": [
+      {
+        "id": "A7",
+        "score": 0.78
+      },
+      {
+        "id": "A26",
+        "score": 0.75
+      },
+      {
+        "id": "A6",
+        "score": 0.70
+      }
+    ],
+    "top1_article": "A7",
+    "response": "Manage inventory.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q86",
+    "retrieved_articles": [
+      {
+        "id": "A55",
+        "score": 0.80
+      },
+      {
+        "id": "A12",
+        "score": 0.75
+      },
+      {
+        "id": "A11",
+        "score": 0.70
+      }
+    ],
+    "top1_article": "A55",
+    "response": "Fix payroll.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q87",
+    "retrieved_articles": [
+      {
+        "id": "A19",
+        "score": 0.80
+      },
+      {
+        "id": "A18",
+        "score": 0.75
+      },
+      {
+        "id": "A17",
+        "score": 0.70
+      }
+    ],
+    "top1_article": "A19",
+    "response": "Vendor account.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q88",
+    "retrieved_articles": [
+      {
+        "id": "A22",
+        "score": 0.78
+      },
+      {
+        "id": "A26",
+        "score": 0.75
+      },
+      {
+        "id": "A31",
+        "score": 0.70
+      }
+    ],
+    "top1_article": "A22",
+    "response": "Generate report.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q89",
+    "retrieved_articles": [
+      {
+        "id": "A2",
+        "score": 0.80
+      },
+      {
+        "id": "A24",
+        "score": 0.75
+      },
+      {
+        "id": "A4",
+        "score": 0.70
+      }
+    ],
+    "top1_article": "A2",
+    "response": "Manage invoices.",
+    "escalation": 0
+  },
+  {
+    "query_id": "Q90",
+    "retrieved_articles": [
+      {
+        "id": "A1",
+        "score": 0.67
+      },
+      {
+        "id": "A2",
+        "score": 0.65
+      },
+      {
+        "id": "A24",
+        "score": 0.63
+      }
+    ],
+    "top1_article": "A1",
+    "response": "Old format.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q91",
+    "retrieved_articles": [
+      {
+        "id": "A6",
+        "score": 0.66
+      },
+      {
+        "id": "A7",
+        "score": 0.65
+      },
+      {
+        "id": "A28",
+        "score": 0.64
+      }
+    ],
+    "top1_article": "A6",
+    "response": "Not syncing.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q92",
+    "retrieved_articles": [
+      {
+        "id": "A11",
+        "score": 0.66
+      },
+      {
+        "id": "A12",
+        "score": 0.65
+      },
+      {
+        "id": "A33",
+        "score": 0.64
+      }
+    ],
+    "top1_article": "A11",
+    "response": "Different payroll.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q93",
+    "retrieved_articles": [
+      {
+        "id": "A16",
+        "score": 0.66
+      },
+      {
+        "id": "A17",
+        "score": 0.65
+      },
+      {
+        "id": "A18",
+        "score": 0.64
+      }
+    ],
+    "top1_article": "A16",
+    "response": "Old rules.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q94",
+    "retrieved_articles": [
+      {
+        "id": "A1",
+        "score": 0.66
+      },
+      {
+        "id": "A2",
+        "score": 0.65
+      },
+      {
+        "id": "A21",
+        "score": 0.64
+      }
+    ],
+    "top1_article": "A1",
+    "response": "Compliance error.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q95",
+    "retrieved_articles": [
+      {
+        "id": "A6",
+        "score": 0.65
+      },
+      {
+        "id": "A7",
+        "score": 0.64
+      },
+      {
+        "id": "A28",
+        "score": 0.63
+      }
+    ],
+    "top1_article": "A6",
+    "response": "Tracking error.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q96",
+    "retrieved_articles": [
+      {
+        "id": "A11",
+        "score": 0.65
+      },
+      {
+        "id": "A12",
+        "score": 0.64
+      },
+      {
+        "id": "A34",
+        "score": 0.63
+      }
+    ],
+    "top1_article": "A11",
+    "response": "Changed behavior.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q97",
+    "retrieved_articles": [
+      {
+        "id": "A16",
+        "score": 0.65
+      },
+      {
+        "id": "A17",
+        "score": 0.64
+      },
+      {
+        "id": "A36",
+        "score": 0.63
+      }
+    ],
+    "top1_article": "A16",
+    "response": "Outdated flow.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q98",
+    "retrieved_articles": [
+      {
+        "id": "A1",
+        "score": 0.65
+      },
+      {
+        "id": "A2",
+        "score": 0.64
+      },
+      {
+        "id": "A21",
+        "score": 0.63
+      }
+    ],
+    "top1_article": "A1",
+    "response": "Rule mismatch.",
+    "escalation": 1
+  },
+  {
+    "query_id": "Q99",
+    "retrieved_articles": [
+      {
+        "id": "A2",
+        "score": 0.70
+      },
+      {
+        "id": "A6",
+        "score": 0.65
+      },
+      {
+        "id": "A11",
+        "score": 0.60
+      }
+    ],
+    "top1_article": "A2",
+    "response": "Fix system.",
+    "escalation": 1
+  }
+]

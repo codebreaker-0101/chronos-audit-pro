@@ -1,0 +1,122 @@
+[
+    {
+        "version": "v1.0",
+        "date": "2021-01-10",
+        "module": "GST",
+        "changes": "Initial GST invoice creation feature"
+    },
+    {
+        "version": "v1.1",
+        "date": "2021-03-15",
+        "module": "Inventory",
+        "changes": "Basic stock tracking added"
+    },
+    {
+        "version": "v1.2",
+        "date": "2021-06-20",
+        "module": "Payroll",
+        "changes": "Salary processing module introduced"
+    },
+    {
+        "version": "v1.3",
+        "date": "2021-09-10",
+        "module": "Vendor",
+        "changes": "Vendor payment feature added"
+    },
+    {
+        "version": "v2.0",
+        "date": "2022-01-05",
+        "module": "GST",
+        "changes": "GST invoice format updated with new tax rules"
+    },
+    {
+        "version": "v2.1",
+        "date": "2022-03-18",
+        "module": "Inventory",
+        "changes": "Real-time stock update system introduced"
+    },
+    {
+        "version": "v2.2",
+        "date": "2022-06-25",
+        "module": "Payroll",
+        "changes": "Compliance deductions updated"
+    },
+    {
+        "version": "v2.3",
+        "date": "2022-09-30",
+        "module": "Vendor",
+        "changes": "Vendor approval workflow introduced"
+    },
+    {
+        "version": "v3.0",
+        "date": "2023-01-12",
+        "module": "GST",
+        "changes": "Automated GST validation added"
+    },
+    {
+        "version": "v3.1",
+        "date": "2023-04-22",
+        "module": "Inventory",
+        "changes": "Bulk inventory upload feature added"
+    },
+    {
+        "version": "v3.2",
+        "date": "2023-07-10",
+        "module": "Payroll",
+        "changes": "Payslip generation improved"
+    },
+    {
+        "version": "v3.3",
+        "date": "2023-10-05",
+        "module": "Vendor",
+        "changes": "Vendor reconciliation tool added"
+    },
+    {
+        "version": "v4.0",
+        "date": "2024-01-15",
+        "module": "GST",
+        "changes": "GST API integration introduced"
+    },
+    {
+        "version": "v4.1",
+        "date": "2024-03-20",
+        "module": "Inventory",
+        "changes": "Inventory analytics dashboard added"
+    },
+    {
+        "version": "v4.2",
+        "date": "2024-06-18",
+        "module": "Payroll",
+        "changes": "Automated payroll scheduling feature"
+    },
+    {
+        "version": "v4.3",
+        "date": "2024-09-25",
+        "module": "Vendor",
+        "changes": "Auto vendor payment scheduling added"
+    },
+    {
+        "version": "v5.0",
+        "date": "2025-01-10",
+        "module": "GST",
+        "changes": "Deprecated manual GST filing, fully automated system"
+    },
+    {
+        "version": "v5.1",
+        "date": "2025-03-12",
+        "module": "Inventory",
+        "changes": "Predictive inventory forecasting introduced"
+    },
+    {
+        "version": "v5.2",
+        "date": "2025-05-30",
+        "module": "Payroll",
+        "changes": "AI-based payroll error detection"
+    },
+    {
+        "version": "v5.3",
+        "date": "2025-08-14",
+        "module": "Vendor",
+        "changes": "Smart vendor reminder notifications"
+    }
+]

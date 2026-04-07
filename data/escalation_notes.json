@@ -1,0 +1,170 @@
+[
+    {
+        "query_id": "Q5",
+        "correct_article_id": "A2",
+        "correct_answer": "Use GST invoice creation with updated tax fields in version 2.1",
+        "failure_reason": "Retrieved article A1 is outdated and does not include updated GST structure",
+        "failure_type": "Staleness"
+    },
+    {
+        "query_id": "Q10",
+        "correct_article_id": "A2",
+        "correct_answer": "Follow latest GST workflow with automated validation",
+        "failure_reason": "Top article A1 reflects deprecated process removed in recent changelog",
+        "failure_type": "Staleness"
+    },
+    {
+        "query_id": "Q13",
+        "correct_article_id": "A12",
+        "correct_answer": "Payroll must include updated compliance deductions and bonus rules",
+        "failure_reason": "Article A11 is outdated and does not reflect new payroll rules",
+        "failure_type": "Staleness"
+    },
+    {
+        "query_id": "Q14",
+        "correct_article_id": "A7",
+        "correct_answer": "Inventory updates must sync in real-time using latest module",
+        "failure_reason": "Article A6 contains old manual inventory update process",
+        "failure_type": "Staleness"
+    },
+    {
+        "query_id": "Q15",
+        "correct_article_id": "A17",
+        "correct_answer": "Vendor payments now require approval workflow before processing",
+        "failure_reason": "Article A16 describes legacy vendor flow without approval system",
+        "failure_type": "Staleness"
+    },
+    {
+        "query_id": "Q16",
+        "correct_article_id": "A2",
+        "correct_answer": "Use new GST filing method compliant with latest regulations",
+        "failure_reason": "Retrieved article contains deprecated filing method",
+        "failure_type": "Staleness"
+    },
+    {
+        "query_id": "Q6",
+        "correct_article_id": "A8",
+        "correct_answer": "Use automated inventory tracking system with sync enabled",
+        "failure_reason": "Retriever returned low similarity article not matching query intent",
+        "failure_type": "Retrieval"
+    },
+    {
+        "query_id": "Q20",
+        "correct_article_id": "A10",
+        "correct_answer": "Check stock discrepancy using reconciliation tool",
+        "failure_reason": "Top article does not match the specific issue described in query",
+        "failure_type": "Retrieval"
+    },
+    {
+        "query_id": "Q30",
+        "correct_article_id": "A41",
+        "correct_answer": "Bulk invoice creation requires batch processing feature",
+        "failure_reason": "No relevant high similarity article retrieved for bulk operation",
+        "failure_type": "Retrieval"
+    },
+    {
+        "query_id": "Q32",
+        "correct_article_id": "A77",
+        "correct_answer": "Use API integration guide for external system connection",
+        "failure_reason": "Retriever surfaced unrelated payroll article instead of integration guide",
+        "failure_type": "Retrieval"
+    },
+    {
+        "query_id": "Q35",
+        "correct_article_id": "A76",
+        "correct_answer": "Inventory API must be enabled and configured before use",
+        "failure_reason": "Low similarity scores indicate retrieval failure",
+        "failure_type": "Retrieval"
+    },
+    {
+        "query_id": "Q36",
+        "correct_article_id": "A75",
+        "correct_answer": "ERP integration requires authentication and mapping setup",
+        "failure_reason": "Top retrieved article does not match integration intent",
+        "failure_type": "Retrieval"
+    },
+    {
+        "query_id": "Q24",
+        "correct_article_id": "A2",
+        "correct_answer": "Use standardized GST invoice format defined in latest version",
+        "failure_reason": "Multiple articles provide conflicting invoice formats causing ambiguity",
+        "failure_type": "Contradiction"
+    },
+    {
+        "query_id": "Q27",
+        "correct_article_id": "A12",
+        "correct_answer": "Payroll calculations must follow unified updated rule set",
+        "failure_reason": "Two similar payroll articles contain conflicting calculation steps",
+        "failure_type": "Contradiction"
+    },
+    {
+        "query_id": "Q28",
+        "correct_article_id": "A7",
+        "correct_answer": "Inventory tracking should follow real-time update method",
+        "failure_reason": "Duplicate inventory articles suggest different update methods",
+        "failure_type": "Contradiction"
+    },
+    {
+        "query_id": "Q29",
+        "correct_article_id": "A17",
+        "correct_answer": "Vendor workflow requires consistent approval and payment steps",
+        "failure_reason": "Conflicting vendor articles lead to inconsistent response",
+        "failure_type": "Contradiction"
+    },
+    {
+        "query_id": "Q63",
+        "correct_article_id": "A37",
+        "correct_answer": "Duplicate vendor entries must be merged using latest tool",
+        "failure_reason": "Conflicting duplicate articles caused hallucinated answer",
+        "failure_type": "Contradiction"
+    },
+    {
+        "query_id": "Q69",
+        "correct_article_id": "A2",
+        "correct_answer": "GST invoices must follow single unified format across modules",
+        "failure_reason": "Multiple similar articles provide contradictory formats",
+        "failure_type": "Contradiction"
+    },
+    {
+        "query_id": "Q33",
+        "correct_article_id": "A74",
+        "correct_answer": "Vendor automation requires setting up auto-payment rules and triggers",
+        "failure_reason": "No knowledge base article exists for vendor automation feature",
+        "failure_type": "Coverage"
+    },
+    {
+        "query_id": "Q70",
+        "correct_article_id": "A75",
+        "correct_answer": "GST API integration requires API key generation and endpoint setup",
+        "failure_reason": "No relevant article found covering GST API integration",
+        "failure_type": "Coverage"
+    },
+    {
+        "query_id": "Q71",
+        "correct_article_id": "A74",
+        "correct_answer": "Auto vendor payment can be configured using scheduling settings",
+        "failure_reason": "Missing documentation for auto vendor feature",
+        "failure_type": "Coverage"
+    },
+    {
+        "query_id": "Q73",
+        "correct_article_id": "A72",
+        "correct_answer": "Inventory prediction uses analytics dashboard and forecasting module",
+        "failure_reason": "No article covers predictive inventory feature",
+        "failure_type": "Coverage"
+    },
+    {
+        "query_id": "Q74",
+        "correct_article_id": "A79",
+        "correct_answer": "Vendor reminders can be configured through notification settings",
+        "failure_reason": "Documentation gap for vendor reminder feature",
+        "failure_type": "Coverage"
+    },
+    {
+        "query_id": "Q75",
+        "correct_article_id": "A75",
+        "correct_answer": "ERP integration requires mapping ERP fields with system modules",
+        "failure_reason": "No KB article exists for ERP integration workflow",
+        "failure_type": "Coverage"
+    }
+]

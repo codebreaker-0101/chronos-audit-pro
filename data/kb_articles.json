@@ -1,0 +1,642 @@
+[
+  {
+    "id": "A1",
+    "title": "GST Invoice Generation (Old Method)",
+    "body": "Go to Sales > Invoice. Add product and generate invoice.",
+    "module": "GST",
+    "version": "v1.0",
+    "last_modified": "2022-01-01"
+  },
+  {
+    "id": "A2",
+    "title": "GST Invoice Generation (New Method)",
+    "body": "Go to Sales > Create Invoice. Select GST type and submit.",
+    "module": "GST",
+    "version": "v2.0",
+    "last_modified": "2023-06-01"
+  },
+  {
+    "id": "A3",
+    "title": "GST Invoice for Services",
+    "body": "Navigate to Sales > Service Invoice. Add GST details and submit.",
+    "module": "GST",
+    "version": "v2.0",
+    "last_modified": "2023-07-10"
+  },
+  {
+    "id": "A4",
+    "title": "Edit GST Invoice",
+    "body": "Go to Sales > Invoice List. Select invoice and edit.",
+    "module": "GST",
+    "version": "v2.0",
+    "last_modified": "2023-05-01"
+  },
+  {
+    "id": "A5",
+    "title": "Delete GST Invoice",
+    "body": "Select invoice and click delete option.",
+    "module": "GST",
+    "version": "v1.0",
+    "last_modified": "2022-03-01"
+  },
+  {
+    "id": "A6",
+    "title": "Inventory Stock Update (Old)",
+    "body": "Go to Inventory > Adjust. Enter stock manually.",
+    "module": "Inventory",
+    "version": "v1.0",
+    "last_modified": "2022-02-01"
+  },
+  {
+    "id": "A7",
+    "title": "Inventory Stock Update (New)",
+    "body": "Go to Inventory > Update Stock. Enter product and quantity.",
+    "module": "Inventory",
+    "version": "v2.0",
+    "last_modified": "2023-08-01"
+  },
+  {
+    "id": "A8",
+    "title": "Add New Product",
+    "body": "Go to Inventory > Add Product and save.",
+    "module": "Inventory",
+    "version": "v2.0",
+    "last_modified": "2023-04-01"
+  },
+  {
+    "id": "A9",
+    "title": "Inventory Adjustment Guide",
+    "body": "Navigate to Inventory > Adjust Stock and confirm.",
+    "module": "Inventory",
+    "version": "v1.0",
+    "last_modified": "2022-04-01"
+  },
+  {
+    "id": "A10",
+    "title": "Inventory Stock Check",
+    "body": "Go to Inventory > View Stock.",
+    "module": "Inventory",
+    "version": "v2.0",
+    "last_modified": "2023-06-15"
+  },
+  {
+    "id": "A11",
+    "title": "Payroll Processing (Old Method)",
+    "body": "Go to Payroll > Run Payroll. Select employees.",
+    "module": "Payroll",
+    "version": "v1.0",
+    "last_modified": "2022-01-15"
+  },
+  {
+    "id": "A12",
+    "title": "Payroll Processing (New Method)",
+    "body": "Go to Payroll > Process Payroll. Choose month and submit.",
+    "module": "Payroll",
+    "version": "v2.0",
+    "last_modified": "2023-07-01"
+  },
+  {
+    "id": "A13",
+    "title": "Generate Payslip",
+    "body": "Go to Payroll > Payslip and download.",
+    "module": "Payroll",
+    "version": "v2.0",
+    "last_modified": "2023-05-10"
+  },
+  {
+    "id": "A14",
+    "title": "Payroll Calculation",
+    "body": "System auto calculates salary based on rules.",
+    "module": "Payroll",
+    "version": "v1.0",
+    "last_modified": "2022-03-10"
+  },
+  {
+    "id": "A15",
+    "title": "Payroll Tax Update",
+    "body": "New tax slabs applied automatically.",
+    "module": "Payroll",
+    "version": "v2.0",
+    "last_modified": "2023-09-01"
+  },
+  {
+    "id": "A16",
+    "title": "Vendor Payment (Old Method)",
+    "body": "Go to Vendor > Pay and confirm.",
+    "module": "Vendor",
+    "version": "v1.0",
+    "last_modified": "2022-02-01"
+  },
+  {
+    "id": "A17",
+    "title": "Vendor Payment (New Method)",
+    "body": "Go to Finance > Vendor Payment and process via bank.",
+    "module": "Vendor",
+    "version": "v2.0",
+    "last_modified": "2023-08-01"
+  },
+  {
+    "id": "A18",
+    "title": "Vendor Payment History",
+    "body": "Go to Vendor > Transactions.",
+    "module": "Vendor",
+    "version": "v2.0",
+    "last_modified": "2023-06-01"
+  },
+  {
+    "id": "A19",
+    "title": "Add Vendor",
+    "body": "Go to Vendor > Add new vendor.",
+    "module": "Vendor",
+    "version": "v2.0",
+    "last_modified": "2023-04-01"
+  },
+  {
+    "id": "A20",
+    "title": "Vendor Reconciliation",
+    "body": "Match payments with invoices.",
+    "module": "Vendor",
+    "version": "v1.0",
+    "last_modified": "2022-05-01"
+  },
+  {
+    "id": "A21",
+    "title": "GST Rate Update",
+    "body": "Update GST rate in product settings.",
+    "module": "GST",
+    "version": "v2.0",
+    "last_modified": "2023-03-01"
+  },
+  {
+    "id": "A22",
+    "title": "GST Report Generation",
+    "body": "Go to Reports > GST Report.",
+    "module": "GST",
+    "version": "v2.0",
+    "last_modified": "2023-06-01"
+  },
+  {
+    "id": "A23",
+    "title": "GST Invoice Duplicate Guide",
+    "body": "Use Sales > Invoice module.",
+    "module": "GST",
+    "version": "v1.0",
+    "last_modified": "2022-02-15"
+  },
+  {
+    "id": "A24",
+    "title": "GST Invoice Alternate Method",
+    "body": "Go to Billing > Invoice Create.",
+    "module": "GST",
+    "version": "v2.0",
+    "last_modified": "2023-07-01"
+  },
+  {
+    "id": "A25",
+    "title": "GST Invoice Correction",
+    "body": "Edit invoice and resubmit.",
+    "module": "GST",
+    "version": "v2.0",
+    "last_modified": "2023-06-01"
+  },
+  {
+    "id": "A26",
+    "title": "Inventory Report",
+    "body": "Go to Reports > Inventory.",
+    "module": "Inventory",
+    "version": "v2.0",
+    "last_modified": "2023-05-01"
+  },
+  {
+    "id": "A27",
+    "title": "Inventory Duplicate Entry Fix",
+    "body": "Remove duplicate entries manually.",
+    "module": "Inventory",
+    "version": "v1.0",
+    "last_modified": "2022-06-01"
+  },
+  {
+    "id": "A28",
+    "title": "Inventory Tracking",
+    "body": "Track stock movements.",
+    "module": "Inventory",
+    "version": "v2.0",
+    "last_modified": "2023-07-01"
+  },
+  {
+    "id": "A29",
+    "title": "Inventory Low Stock Alert",
+    "body": "System alerts when stock is low.",
+    "module": "Inventory",
+    "version": "v2.0",
+    "last_modified": "2023-08-01"
+  },
+  {
+    "id": "A30",
+    "title": "Inventory Old Tracking Method",
+    "body": "Manual tracking via sheets.",
+    "module": "Inventory",
+    "version": "v1.0",
+    "last_modified": "2022-01-01"
+  },
+  {
+    "id": "A31",
+    "title": "Payroll Report",
+    "body": "Generate payroll reports monthly.",
+    "module": "Payroll",
+    "version": "v2.0",
+    "last_modified": "2023-05-01"
+  },
+  {
+    "id": "A32",
+    "title": "Payroll Duplicate Calculation Issue",
+    "body": "Check duplicate entries.",
+    "module": "Payroll",
+    "version": "v1.0",
+    "last_modified": "2022-04-01"
+  },
+  {
+    "id": "A33",
+    "title": "Payroll Salary Fix",
+    "body": "Correct salary manually.",
+    "module": "Payroll",
+    "version": "v2.0",
+    "last_modified": "2023-07-01"
+  },
+  {
+    "id": "A34",
+    "title": "Payroll UI Update",
+    "body": "New interface for payroll.",
+    "module": "Payroll",
+    "version": "v2.0",
+    "last_modified": "2023-08-01"
+  },
+  {
+    "id": "A35",
+    "title": "Payroll Old Rules",
+    "body": "Uses previous tax rules.",
+    "module": "Payroll",
+    "version": "v1.0",
+    "last_modified": "2022-01-01"
+  },
+  {
+    "id": "A36",
+    "title": "Vendor Payment Report",
+    "body": "View payment reports.",
+    "module": "Vendor",
+    "version": "v2.0",
+    "last_modified": "2023-05-01"
+  },
+  {
+    "id": "A37",
+    "title": "Vendor Payment Duplicate Issue",
+    "body": "Check duplicate transactions.",
+    "module": "Vendor",
+    "version": "v1.0",
+    "last_modified": "2022-06-01"
+  },
+  {
+    "id": "A38",
+    "title": "Vendor Payment API Integration",
+    "body": "API support for payments.",
+    "module": "Vendor",
+    "version": "v2.0",
+    "last_modified": "2023-09-01"
+  },
+  {
+    "id": "A39",
+    "title": "Vendor Old Workflow",
+    "body": "Manual payment workflow.",
+    "module": "Vendor",
+    "version": "v1.0",
+    "last_modified": "2022-02-01"
+  },
+  {
+    "id": "A40",
+    "title": "Vendor Payment Approval",
+    "body": "Approve payments before processing.",
+    "module": "Vendor",
+    "version": "v2.0",
+    "last_modified": "2023-07-01"
+  },
+  {
+    "id": "A41",
+    "title": "GST Invoice Bulk Generation",
+    "body": "Generate invoices in bulk.",
+    "module": "GST",
+    "version": "v2.0",
+    "last_modified": "2023-08-01"
+  },
+  {
+    "id": "A42",
+    "title": "GST Invoice Email Sending",
+    "body": "Send invoice via email.",
+    "module": "GST",
+    "version": "v2.0",
+    "last_modified": "2023-06-01"
+  },
+  {
+    "id": "A43",
+    "title": "GST Old Email Method",
+    "body": "Manual email sending.",
+    "module": "GST",
+    "version": "v1.0",
+    "last_modified": "2022-03-01"
+  },
+  {
+    "id": "A44",
+    "title": "GST Template Customization",
+    "body": "Customize invoice template.",
+    "module": "GST",
+    "version": "v2.0",
+    "last_modified": "2023-07-01"
+  },
+  {
+    "id": "A45",
+    "title": "GST Template Old Version",
+    "body": "Old template method.",
+    "module": "GST",
+    "version": "v1.0",
+    "last_modified": "2022-01-01"
+  },
+  {
+    "id": "A46",
+    "title": "Inventory Bulk Update",
+    "body": "Update multiple items.",
+    "module": "Inventory",
+    "version": "v2.0",
+    "last_modified": "2023-08-01"
+  },
+  {
+    "id": "A47",
+    "title": "Inventory Import CSV",
+    "body": "Import items via CSV.",
+    "module": "Inventory",
+    "version": "v2.0",
+    "last_modified": "2023-06-01"
+  },
+  {
+    "id": "A48",
+    "title": "Inventory Export Data",
+    "body": "Export stock data.",
+    "module": "Inventory",
+    "version": "v2.0",
+    "last_modified": "2023-05-01"
+  },
+  {
+    "id": "A49",
+    "title": "Inventory Old Import Method",
+    "body": "Manual entry only.",
+    "module": "Inventory",
+    "version": "v1.0",
+    "last_modified": "2022-01-01"
+  },
+  {
+    "id": "A50",
+    "title": "Inventory Data Cleanup",
+    "body": "Remove invalid entries.",
+    "module": "Inventory",
+    "version": "v2.0",
+    "last_modified": "2023-07-01"
+  },
+  {
+    "id": "A51",
+    "title": "Payroll Bulk Processing",
+    "body": "Process payroll in bulk.",
+    "module": "Payroll",
+    "version": "v2.0",
+    "last_modified": "2023-08-01"
+  },
+  {
+    "id": "A52",
+    "title": "Payroll CSV Upload",
+    "body": "Upload payroll data.",
+    "module": "Payroll",
+    "version": "v2.0",
+    "last_modified": "2023-06-01"
+  },
+  {
+    "id": "A53",
+    "title": "Payroll Export",
+    "body": "Export payroll data.",
+    "module": "Payroll",
+    "version": "v2.0",
+    "last_modified": "2023-05-01"
+  },
+  {
+    "id": "A54",
+    "title": "Payroll Old Export Method",
+    "body": "Manual export.",
+    "module": "Payroll",
+    "version": "v1.0",
+    "last_modified": "2022-01-01"
+  },
+  {
+    "id": "A55",
+    "title": "Payroll Error Handling",
+    "body": "Fix payroll errors.",
+    "module": "Payroll",
+    "version": "v2.0",
+    "last_modified": "2023-07-01"
+  },
+  {
+    "id": "A56",
+    "title": "Vendor Bulk Payment",
+    "body": "Pay multiple vendors.",
+    "module": "Vendor",
+    "version": "v2.0",
+    "last_modified": "2023-08-01"
+  },
+  {
+    "id": "A57",
+    "title": "Vendor CSV Upload",
+    "body": "Upload vendor data.",
+    "module": "Vendor",
+    "version": "v2.0",
+    "last_modified": "2023-06-01"
+  },
+  {
+    "id": "A58",
+    "title": "Vendor Export",
+    "body": "Export vendor data.",
+    "module": "Vendor",
+    "version": "v2.0",
+    "last_modified": "2023-05-01"
+  },
+  {
+    "id": "A59",
+    "title": "Vendor Old Export Method",
+    "body": "Manual export only.",
+    "module": "Vendor",
+    "version": "v1.0",
+    "last_modified": "2022-01-01"
+  },
+  {
+    "id": "A60",
+    "title": "Vendor Error Handling",
+    "body": "Fix vendor issues.",
+    "module": "Vendor",
+    "version": "v2.0",
+    "last_modified": "2023-07-01"
+  },
+  {
+    "id": "A61",
+    "title": "GST Dashboard",
+    "body": "View GST analytics dashboard.",
+    "module": "GST",
+    "version": "v2.0",
+    "last_modified": "2023-09-01"
+  },
+  {
+    "id": "A62",
+    "title": "Inventory Dashboard",
+    "body": "View inventory analytics.",
+    "module": "Inventory",
+    "version": "v2.0",
+    "last_modified": "2023-09-01"
+  },
+  {
+    "id": "A63",
+    "title": "Payroll Dashboard",
+    "body": "View payroll analytics.",
+    "module": "Payroll",
+    "version": "v2.0",
+    "last_modified": "2023-09-01"
+  },
+  {
+    "id": "A64",
+    "title": "Vendor Dashboard",
+    "body": "View vendor analytics.",
+    "module": "Vendor",
+    "version": "v2.0",
+    "last_modified": "2023-09-01"
+  },
+  {
+    "id": "A65",
+    "title": "System Settings",
+    "body": "Manage system configurations.",
+    "module": "General",
+    "version": "v2.0",
+    "last_modified": "2023-06-01"
+  },
+  {
+    "id": "A66",
+    "title": "User Management",
+    "body": "Add and manage users.",
+    "module": "General",
+    "version": "v2.0",
+    "last_modified": "2023-05-01"
+  },
+  {
+    "id": "A67",
+    "title": "Access Control",
+    "body": "Set permissions.",
+    "module": "General",
+    "version": "v2.0",
+    "last_modified": "2023-06-01"
+  },
+  {
+    "id": "A68",
+    "title": "Backup System",
+    "body": "Backup data regularly.",
+    "module": "General",
+    "version": "v2.0",
+    "last_modified": "2023-07-01"
+  },
+  {
+    "id": "A69",
+    "title": "Restore Data",
+    "body": "Restore from backup.",
+    "module": "General",
+    "version": "v2.0",
+    "last_modified": "2023-07-01"
+  },
+  {
+    "id": "A70",
+    "title": "System Logs",
+    "body": "View logs for debugging.",
+    "module": "General",
+    "version": "v2.0",
+    "last_modified": "2023-08-01"
+  },
+  {
+    "id": "A71",
+    "title": "GST Advanced Reporting",
+    "body": "Advanced GST analytics.",
+    "module": "GST",
+    "version": "v2.0",
+    "last_modified": "2023-09-01"
+  },
+  {
+    "id": "A72",
+    "title": "Inventory Prediction",
+    "body": "Predict stock demand.",
+    "module": "Inventory",
+    "version": "v2.0",
+    "last_modified": "2023-09-01"
+  },
+  {
+    "id": "A73",
+    "title": "Payroll Automation",
+    "body": "Automate payroll tasks.",
+    "module": "Payroll",
+    "version": "v2.0",
+    "last_modified": "2023-09-01"
+  },
+  {
+    "id": "A74",
+    "title": "Vendor Automation",
+    "body": "Automate vendor payments.",
+    "module": "Vendor",
+    "version": "v2.0",
+    "last_modified": "2023-09-01"
+  },
+  {
+    "id": "A75",
+    "title": "GST API Integration",
+    "body": "Integrate GST with APIs.",
+    "module": "GST",
+    "version": "v2.0",
+    "last_modified": "2023-09-01"
+  },
+  {
+    "id": "A76",
+    "title": "Inventory API Integration",
+    "body": "Integrate inventory with APIs.",
+    "module": "Inventory",
+    "version": "v2.0",
+    "last_modified": "2023-09-01"
+  },
+  {
+    "id": "A77",
+    "title": "Payroll API Integration",
+    "body": "Integrate payroll systems.",
+    "module": "Payroll",
+    "version": "v2.0",
+    "last_modified": "2023-09-01"
+  },
+  {
+    "id": "A78",
+    "title": "Vendor API Integration",
+    "body": "Integrate vendor systems.",
+    "module": "Vendor",
+    "version": "v2.0",
+    "last_modified": "2023-09-01"
+  },
+  {
+    "id": "A79",
+    "title": "System Notifications",
+    "body": "Manage alerts.",
+    "module": "General",
+    "version": "v2.0",
+    "last_modified": "2023-09-01"
+  },
+  {
+    "id": "A80",
+    "title": "Audit Logs",
+    "body": "Track system changes.",
+    "module": "General",
+    "version": "v2.0",
+    "last_modified": "2023-09-01"
+  }
+]

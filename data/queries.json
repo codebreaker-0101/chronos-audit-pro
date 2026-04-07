@@ -1,0 +1,402 @@
+[
+  {
+    "query_id": "Q0",
+    "text": "How do I generate a GST invoice for goods?"
+  },
+  {
+    "query_id": "Q1",
+    "text": "Steps to create a GST invoice in the system"
+  },
+  {
+    "query_id": "Q2",
+    "text": "How to update stock quantity in inventory module?"
+  },
+  {
+    "query_id": "Q3",
+    "text": "How can I process payroll for employees?"
+  },
+  {
+    "query_id": "Q4",
+    "text": "How to record vendor payment using bank transfer?"
+  },
+  {
+    "query_id": "Q5",
+    "text": "Where can I find GST invoice generation option?"
+  },
+  {
+    "query_id": "Q6",
+    "text": "How to add new product in inventory?"
+  },
+  {
+    "query_id": "Q7",
+    "text": "Steps to calculate salary in payroll system"
+  },
+  {
+    "query_id": "Q8",
+    "text": "How to view vendor payment history?"
+  },
+  {
+    "query_id": "Q9",
+    "text": "How to edit an existing GST invoice?"
+  },
+  {
+    "query_id": "Q10",
+    "text": "How to generate GST invoice after latest update?"
+  },
+  {
+    "query_id": "Q11",
+    "text": "Did GST invoice rules change recently?"
+  },
+  {
+    "query_id": "Q12",
+    "text": "How to use new GST tax rules introduced in 2023?"
+  },
+  {
+    "query_id": "Q13",
+    "text": "Payroll process changed after update, how to use new flow?"
+  },
+  {
+    "query_id": "Q14",
+    "text": "Inventory update process after new version release?"
+  },
+  {
+    "query_id": "Q15",
+    "text": "Vendor payment workflow updated recently, what are the steps?"
+  },
+  {
+    "query_id": "Q16",
+    "text": "Old GST invoice method not working after update, what to do?"
+  },
+  {
+    "query_id": "Q17",
+    "text": "How to follow new compliance rules for GST invoicing?"
+  },
+  {
+    "query_id": "Q18",
+    "text": "What changed in payroll module after latest release?"
+  },
+  {
+    "query_id": "Q19",
+    "text": "How to generate invoice with updated GST rates?"
+  },
+  {
+    "query_id": "Q20",
+    "text": "Why is my inventory not updating after stock entry?"
+  },
+  {
+    "query_id": "Q21",
+    "text": "GST invoice generated but tax calculation is wrong"
+  },
+  {
+    "query_id": "Q22",
+    "text": "Payroll calculation showing incorrect salary amount"
+  },
+  {
+    "query_id": "Q23",
+    "text": "Vendor payment failed but transaction deducted"
+  },
+  {
+    "query_id": "Q24",
+    "text": "Why are two different methods shown for invoice creation?"
+  },
+  {
+    "query_id": "Q25",
+    "text": "System shows duplicate inventory values, how to fix?"
+  },
+  {
+    "query_id": "Q26",
+    "text": "Why is GST invoice format different in two sections?"
+  },
+  {
+    "query_id": "Q27",
+    "text": "Payroll module showing conflicting results for same employee"
+  },
+  {
+    "query_id": "Q28",
+    "text": "Inventory count mismatch after update"
+  },
+  {
+    "query_id": "Q29",
+    "text": "Vendor payment showing inconsistent status"
+  },
+  {
+    "query_id": "Q30",
+    "text": "How to automate GST invoice generation process?"
+  },
+  {
+    "query_id": "Q31",
+    "text": "Is there a way to bulk update inventory items?"
+  },
+  {
+    "query_id": "Q32",
+    "text": "How to integrate payroll with external HR software?"
+  },
+  {
+    "query_id": "Q33",
+    "text": "Can I schedule vendor payments automatically?"
+  },
+  {
+    "query_id": "Q34",
+    "text": "How to export GST invoices to Excel?"
+  },
+  {
+    "query_id": "Q35",
+    "text": "Is there API support for inventory management?"
+  },
+  {
+    "query_id": "Q36",
+    "text": "How to connect accounting system with GST module?"
+  },
+  {
+    "query_id": "Q37",
+    "text": "Can I auto-calculate payroll taxes monthly?"
+  },
+  {
+    "query_id": "Q38",
+    "text": "How to generate reports for vendor payments?"
+  },
+  {
+    "query_id": "Q39",
+    "text": "Is there a dashboard for inventory analytics?"
+  },
+  {
+    "query_id": "Q40",
+    "text": "Steps to delete a GST invoice"
+  },
+  {
+    "query_id": "Q41",
+    "text": "How to check inventory stock availability?"
+  },
+  {
+    "query_id": "Q42",
+    "text": "How to generate payslip for employees?"
+  },
+  {
+    "query_id": "Q43",
+    "text": "Where to find vendor details in system?"
+  },
+  {
+    "query_id": "Q44",
+    "text": "How to update GST rate for products?"
+  },
+  {
+    "query_id": "Q45",
+    "text": "How to create recurring payroll entries?"
+  },
+  {
+    "query_id": "Q46",
+    "text": "Steps to reconcile vendor payments"
+  },
+  {
+    "query_id": "Q47",
+    "text": "How to search invoices by date?"
+  },
+  {
+    "query_id": "Q48",
+    "text": "How to reset inventory data?"
+  },
+  {
+    "query_id": "Q49",
+    "text": "How to cancel vendor payment transaction?"
+  },
+  {
+    "query_id": "Q50",
+    "text": "How to generate GST invoice for services after update?"
+  },
+  {
+    "query_id": "Q51",
+    "text": "Why is old GST invoice method deprecated?"
+  },
+  {
+    "query_id": "Q52",
+    "text": "New payroll rules not reflecting, what to do?"
+  },
+  {
+    "query_id": "Q53",
+    "text": "Inventory module updated, where is stock update option now?"
+  },
+  {
+    "query_id": "Q54",
+    "text": "Vendor payment options changed in latest version"
+  },
+  {
+    "query_id": "Q55",
+    "text": "How to use new GST compliance features?"
+  },
+  {
+    "query_id": "Q56",
+    "text": "Steps changed for invoice approval after update"
+  },
+  {
+    "query_id": "Q57",
+    "text": "Why payroll UI looks different after update?"
+  },
+  {
+    "query_id": "Q58",
+    "text": "Inventory tracking method changed recently"
+  },
+  {
+    "query_id": "Q59",
+    "text": "How to adapt to new vendor payment workflow?"
+  },
+  {
+    "query_id": "Q60",
+    "text": "Why is GST invoice not saving properly?"
+  },
+  {
+    "query_id": "Q61",
+    "text": "Inventory values not matching physical stock"
+  },
+  {
+    "query_id": "Q62",
+    "text": "Payroll deductions incorrect after calculation"
+  },
+  {
+    "query_id": "Q63",
+    "text": "Vendor payment duplicated in records"
+  },
+  {
+    "query_id": "Q64",
+    "text": "Different GST values shown for same product"
+  },
+  {
+    "query_id": "Q65",
+    "text": "Inventory system showing negative stock"
+  },
+  {
+    "query_id": "Q66",
+    "text": "Payroll report inconsistent across months"
+  },
+  {
+    "query_id": "Q67",
+    "text": "Vendor payment status stuck as pending"
+  },
+  {
+    "query_id": "Q68",
+    "text": "Invoice totals not matching item values"
+  },
+  {
+    "query_id": "Q69",
+    "text": "System shows multiple GST invoice formats"
+  },
+  {
+    "query_id": "Q70",
+    "text": "How to integrate GST system with banking API?"
+  },
+  {
+    "query_id": "Q71",
+    "text": "Can I automate vendor reconciliation process?"
+  },
+  {
+    "query_id": "Q72",
+    "text": "How to build custom payroll reports?"
+  },
+  {
+    "query_id": "Q73",
+    "text": "Is there AI-based inventory prediction?"
+  },
+  {
+    "query_id": "Q74",
+    "text": "How to enable auto-reminders for vendor payments?"
+  },
+  {
+    "query_id": "Q75",
+    "text": "Can I connect GST module with ERP system?"
+  },
+  {
+    "query_id": "Q76",
+    "text": "How to schedule inventory audits automatically?"
+  },
+  {
+    "query_id": "Q77",
+    "text": "Is bulk payroll processing supported?"
+  },
+  {
+    "query_id": "Q78",
+    "text": "How to export vendor payments to external tools?"
+  },
+  {
+    "query_id": "Q79",
+    "text": "Can I customize GST invoice templates?"
+  },
+  {
+    "query_id": "Q80",
+    "text": "How to create invoice quickly?"
+  },
+  {
+    "query_id": "Q81",
+    "text": "Steps to update stock levels"
+  },
+  {
+    "query_id": "Q82",
+    "text": "How to run payroll process"
+  },
+  {
+    "query_id": "Q83",
+    "text": "How to pay vendors"
+  },
+  {
+    "query_id": "Q84",
+    "text": "How to check GST report"
+  },
+  {
+    "query_id": "Q85",
+    "text": "How to manage inventory"
+  },
+  {
+    "query_id": "Q86",
+    "text": "How to handle payroll errors"
+  },
+  {
+    "query_id": "Q87",
+    "text": "Where to manage vendor accounts"
+  },
+  {
+    "query_id": "Q88",
+    "text": "How to generate reports"
+  },
+  {
+    "query_id": "Q89",
+    "text": "How to manage invoices"
+  },
+  {
+    "query_id": "Q90",
+    "text": "GST invoice showing outdated format after update"
+  },
+  {
+    "query_id": "Q91",
+    "text": "Inventory not syncing after latest release"
+  },
+  {
+    "query_id": "Q92",
+    "text": "Payroll calculation differs after system update"
+  },
+  {
+    "query_id": "Q93",
+    "text": "Vendor payment rules changed recently"
+  },
+  {
+    "query_id": "Q94",
+    "text": "GST compliance error after new update"
+  },
+  {
+    "query_id": "Q95",
+    "text": "Inventory tracking incorrect after update"
+  },
+  {
+    "query_id": "Q96",
+    "text": "Payroll module behaving differently now"
+  },
+  {
+    "query_id": "Q97",
+    "text": "Vendor payment workflow outdated"
+  },
+  {
+    "query_id": "Q98",
+    "text": "GST invoice not matching new rules"
+  },
+  {
+    "query_id": "Q99",
+    "text": "How to fix system issues after update?"
+  }
+]
