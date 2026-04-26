@@ -82,33 +82,33 @@
       "module_health": [
         {
           "module": "GST",
-          "mean_crs": 0.44450584795321635,
-          "max_crs": 0.8172,
-          "article_count": 171
+          "mean_crs": 0.34226666666666666,
+          "max_crs": 0.8079,
+          "article_count": 18
         },
         {
           "module": "General",
-          "mean_crs": 0.27756927710843377,
-          "max_crs": 0.5997,
-          "article_count": 166
+          "mean_crs": 0.0,
+          "max_crs": 0.0,
+          "article_count": 8
         },
         {
           "module": "Inventory",
-          "mean_crs": 0.4407421052631579,
-          "max_crs": 0.8123,
-          "article_count": 171
+          "mean_crs": 0.29336111111111113,
+          "max_crs": 0.6311,
+          "article_count": 18
         },
         {
           "module": "Payroll",
-          "mean_crs": 0.42660760233918127,
-          "max_crs": 0.7991,
-          "article_count": 171
+          "mean_crs": 0.23691666666666666,
+          "max_crs": 0.614,
+          "article_count": 18
         },
         {
           "module": "Vendor",
-          "mean_crs": 0.43734561403508776,
-          "max_crs": 0.7987,
-          "article_count": 171
+          "mean_crs": 0.24386666666666665,
+          "max_crs": 0.6155,
+          "article_count": 18
         }
       ]
     }

@@ -5,7 +5,7 @@ Fully compatible with:
 - stage1_health_scores_fixed.py
 - stage2_attribution_fixed.py
 - stage3_remediation.py
-- stage4_shadow_eval_fixed.py (WINNING VERSION)
+- stage4_shadow_eval_fixed.py
 
 Usage:
   python run_fixed.py
@@ -33,7 +33,7 @@ else:
 stages = [
     ("Stage 2 — Hybrid Attribution", "stage2_attribution_fixed.py"),
     ("Stage 3 — Remediation Ranker", "stage3_remediation.py"),
-    ("Stage 4 — Shadow Evaluation (WINNING)", "stage4_shadow_eval_fixed.py"),
+    ("Stage 4 — Shadow Evaluation", "stage4_shadow_eval_fixed.py"),
 ]
 
 for name, script in stages:
