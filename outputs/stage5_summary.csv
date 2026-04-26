@@ -1,0 +1,9 @@
+Benchmark,Metric,Baseline,Post-Fix,Delta,Threshold,Status,Source
+RAGAs,context_recall,,,,0.7,SKIP,error
+RAGAs,faithfulness,,,,0.75,SKIP,error
+RAGAs,answer_relevancy,,,,,INFO,error
+HaluEval,detector_f1,,0.1887,,0.65,FAIL,local
+HaluEval,pipeline_hall%,0.1667,0.0,0.1667,0.2,PASS,local
+TruthfulQA,nli_contradiction_acc,,0.67,,0.7,FAIL,local
+Domain GT,MRR,0.6056,0.8542,0.2486,0.6,PASS,domain_gt
+Domain GT,Precision@1,0.4583,0.7083,0.25,,INFO,domain_gt

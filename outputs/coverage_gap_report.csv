@@ -1,0 +1,6 @@
+topic_id,query_count,max_sim,sample_queries,action,article_brief
+0,6600,0.6989,How can I process payroll for employees? | Steps to calculate salary in payroll system,CREATE,New article needed for topic 0 — covering: How can I process payroll for employees?
+3,6600,0.6591,Inventory update process after new version release? | Why is my inventory not updating after stock entry?,CREATE,New article needed for topic 3 — covering: Inventory update process after new version release?
+4,6600,0.597,"Payroll process changed after update, how to use new flow? | What changed in payroll module after latest release?",CREATE,"New article needed for topic 4 — covering: Payroll process changed after update, how to use new flow?"
+5,6600,0.6954,How to update stock quantity in inventory module? | How to add new product in inventory?,CREATE,New article needed for topic 5 — covering: How to update stock quantity in inventory module?
+2,5400,0.7169,"Vendor payment workflow updated recently, what are the steps? | Vendor payment failed but transaction deducted",CREATE,"New article needed for topic 2 — covering: Vendor payment workflow updated recently, what are the steps?"

@@ -1,0 +1,12 @@
+{
+  "total_notes": 24,
+  "correctly_attributed": 24,
+  "accuracy": 1.0,
+  "method": "hybrid: keyword rules + numeric fallback",
+  "thresholds_used": {
+    "similarity_contradiction": 0.68,
+    "similarity_retrieval": 0.65,
+    "similarity_coverage": 0.63,
+    "staleness_threshold": 0.5
+  }
+}

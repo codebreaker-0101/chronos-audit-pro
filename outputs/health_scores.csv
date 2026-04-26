@@ -1,0 +1,81 @@
+article_id,title,module,version,staleness_score,contradiction_score,rqs_score,coverage_score,crs
+A1,GST Invoice Generation (Old Method),GST,v1.0,0.7088,0.9764,1.0,0.0,0.8079
+A75,GST API Integration,GST,v2.0,0.8489,0.0,1.0,0.0,0.6547
+A2,GST Invoice Generation (New Method),GST,v2.0,0.6408,0.973,0.6364,0.0,0.6414
+A72,Inventory Prediction,Inventory,v2.0,0.7704,0.0,1.0,0.0,0.6311
+A74,Vendor Automation,Vendor,v2.0,0.7183,0.0,1.0,0.0,0.6155
+A30,Inventory Old Tracking Method,Inventory,v1.0,0.7143,0.0,1.0,0.0,0.6143
+A11,Payroll Processing (Old Method),Payroll,v1.0,0.6332,0.0,1.0,0.24,0.614
+A16,Vendor Payment (Old Method),Vendor,v1.0,0.6775,0.0,1.0,0.0,0.6033
+A6,Inventory Stock Update (Old),Inventory,v1.0,0.6207,0.0,1.0,0.0,0.5862
+A56,Vendor Bulk Payment,Vendor,v2.0,0.5958,0.0,1.0,0.0,0.5787
+A77,Payroll API Integration,Payroll,v2.0,0.593,0.0,1.0,0.0,0.5779
+A41,GST Invoice Bulk Generation,GST,v2.0,0.5884,0.0,1.0,0.0,0.5765
+A76,Inventory API Integration,Inventory,v2.0,0.5683,0.0,1.0,0.0,0.5705
+A23,GST Invoice Duplicate Guide,GST,v1.0,0.7277,0.9941,0.0,0.0,0.4171
+A7,Inventory Stock Update (New),Inventory,v2.0,0.5431,0.9877,0.0,0.3,0.3905
+A3,GST Invoice for Services,GST,v2.0,0.6219,0.998,0.0,0.0,0.3862
+A9,Inventory Adjustment Guide,Inventory,v1.0,0.6119,0.9923,0.0,0.0,0.382
+A4,Edit GST Invoice,GST,v2.0,0.599,0.9951,0.0,0.0,0.3787
+A24,GST Invoice Alternate Method,GST,v2.0,0.5869,0.9888,0.0,0.0,0.3738
+A51,Payroll Bulk Processing,Payroll,v2.0,0.5724,0.0,0.3333,0.0,0.305
+A62,Inventory Dashboard,Inventory,v2.0,0.8013,0.0,0.0,0.0,0.2404
+A73,Payroll Automation,Payroll,v2.0,0.7562,0.0,0.0,0.0,0.2269
+A43,GST Old Email Method,GST,v1.0,0.7271,0.0,0.0,0.0,0.2181
+A35,Payroll Old Rules,Payroll,v1.0,0.7209,0.0,0.0,0.0,0.2163
+A45,GST Template Old Version,GST,v1.0,0.7181,0.0,0.0,0.0,0.2154
+A13,Generate Payslip,Payroll,v2.0,0.7086,0.0,0.0,0.0,0.2126
+A55,Payroll Error Handling,Payroll,v2.0,0.7037,0.0,0.0,0.0,0.2111
+A20,Vendor Reconciliation,Vendor,v1.0,0.6967,0.0,0.0,0.0,0.209
+A37,Vendor Payment Duplicate Issue,Vendor,v1.0,0.6218,0.0,0.0,0.22,0.2085
+A5,Delete GST Invoice,GST,v1.0,0.6841,0.0,0.0,0.0,0.2052
+A71,GST Advanced Reporting,GST,v2.0,0.6837,0.0,0.0,0.0,0.2051
+A14,Payroll Calculation,Payroll,v1.0,0.6716,0.0,0.0,0.0,0.2015
+A22,GST Report Generation,GST,v2.0,0.6546,0.0,0.0,0.0,0.1964
+A39,Vendor Old Workflow,Vendor,v1.0,0.6472,0.0,0.0,0.0,0.1942
+A40,Vendor Payment Approval,Vendor,v2.0,0.6458,0.0,0.0,0.0,0.1937
+A61,GST Dashboard,GST,v2.0,0.6361,0.0,0.0,0.0,0.1908
+A26,Inventory Report,Inventory,v2.0,0.6323,0.0,0.0,0.0,0.1897
+A46,Inventory Bulk Update,Inventory,v2.0,0.6275,0.0,0.0,0.0,0.1882
+A42,GST Invoice Email Sending,GST,v2.0,0.6127,0.0,0.0,0.0,0.1838
+A28,Inventory Tracking,Inventory,v2.0,0.6124,0.0,0.0,0.0,0.1837
+A60,Vendor Error Handling,Vendor,v2.0,0.6114,0.0,0.0,0.0,0.1834
+A49,Inventory Old Import Method,Inventory,v1.0,0.6084,0.0,0.0,0.0,0.1825
+A15,Payroll Tax Update,Payroll,v2.0,0.6033,0.0,0.0,0.0,0.181
+A32,Payroll Duplicate Calculation Issue,Payroll,v1.0,0.5984,0.0,0.0,0.0,0.1795
+A78,Vendor API Integration,Vendor,v2.0,0.5931,0.0,0.0,0.0,0.1779
+A54,Payroll Old Export Method,Payroll,v1.0,0.5889,0.0,0.0,0.0,0.1767
+A34,Payroll UI Update,Payroll,v2.0,0.5863,0.0,0.0,0.0,0.1759
+A27,Inventory Duplicate Entry Fix,Inventory,v1.0,0.5852,0.0,0.0,0.0,0.1756
+A21,GST Rate Update,GST,v2.0,0.5812,0.0,0.0,0.0,0.1744
+A47,Inventory Import CSV,Inventory,v2.0,0.5672,0.0,0.0,0.0,0.1702
+A25,GST Invoice Correction,GST,v2.0,0.5673,0.0,0.0,0.0,0.1702
+A12,Payroll Processing (New Method),Payroll,v2.0,0.5631,0.0,0.0,0.0,0.1689
+A63,Payroll Dashboard,Payroll,v2.0,0.5626,0.0,0.0,0.0,0.1688
+A33,Payroll Salary Fix,Payroll,v2.0,0.5608,0.0,0.0,0.0,0.1682
+A17,Vendor Payment (New Method),Vendor,v2.0,0.5594,0.0,0.0,0.0,0.1678
+A64,Vendor Dashboard,Vendor,v2.0,0.5578,0.0,0.0,0.0,0.1673
+A38,Vendor Payment API Integration,Vendor,v2.0,0.5545,0.0,0.0,0.0,0.1663
+A52,Payroll CSV Upload,Payroll,v2.0,0.5508,0.0,0.0,0.0,0.1652
+A44,GST Template Customization,GST,v2.0,0.5505,0.0,0.0,0.0,0.1651
+A31,Payroll Report,Payroll,v2.0,0.5457,0.0,0.0,0.0,0.1637
+A18,Vendor Payment History,Vendor,v2.0,0.5439,0.0,0.0,0.0,0.1632
+A10,Inventory Stock Check,Inventory,v2.0,0.5425,0.0,0.0,0.0,0.1627
+A58,Vendor Export,Vendor,v2.0,0.532,0.0,0.0,0.0,0.1596
+A19,Add Vendor,Vendor,v2.0,0.5314,0.0,0.0,0.0,0.1594
+A50,Inventory Data Cleanup,Inventory,v2.0,0.5243,0.0,0.0,0.0,0.1573
+A59,Vendor Old Export Method,Vendor,v1.0,0.5237,0.0,0.0,0.0,0.1571
+A48,Inventory Export Data,Inventory,v2.0,0.5214,0.0,0.0,0.0,0.1564
+A53,Payroll Export,Payroll,v2.0,0.5044,0.0,0.0,0.0,0.1513
+A8,Add New Product,Inventory,v2.0,0.4988,0.0,0.0,0.0,0.1496
+A29,Inventory Low Stock Alert,Inventory,v2.0,0.4987,0.0,0.0,0.0,0.1496
+A36,Vendor Payment Report,Vendor,v2.0,0.4926,0.0,0.0,0.0,0.1478
+A57,Vendor CSV Upload,Vendor,v2.0,0.4565,0.0,0.0,0.0,0.1369
+A79,System Notifications,General,v2.0,0.0,0.0,0.0,0.0,0.0
+A66,User Management,General,v2.0,0.0,0.0,0.0,0.0,0.0
+A70,System Logs,General,v2.0,0.0,0.0,0.0,0.0,0.0
+A69,Restore Data,General,v2.0,0.0,0.0,0.0,0.0,0.0
+A68,Backup System,General,v2.0,0.0,0.0,0.0,0.0,0.0
+A67,Access Control,General,v2.0,0.0,0.0,0.0,0.0,0.0
+A65,System Settings,General,v2.0,0.0,0.0,0.0,0.0,0.0
+A80,Audit Logs,General,v2.0,0.0,0.0,0.0,0.0,0.0

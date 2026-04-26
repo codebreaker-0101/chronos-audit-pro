@@ -1,0 +1,181 @@
+{
+  "pipeline": "Chronos-Audit Pro",
+  "project": "TNSDC Naan Mudhalvan 2026 \u00b7 PS-16",
+  "overall_pass_rate": "2/4 measurable checks",
+  "skipped_checks": 2,
+  "info_only_checks": 2,
+  "pipeline_status": "NEEDS IMPROVEMENT",
+  "stage5_results": {
+    "RAGAs": {
+      "source": "error",
+      "error": "The api_key client option must be set either by passing api_key to the client or by setting the OPENAI_API_KEY environment variable",
+      "baseline": {
+        "faithfulness": null,
+        "answer_relevancy": null,
+        "context_recall": null,
+        "context_precision": null
+      },
+      "post_fix": {
+        "faithfulness": null,
+        "answer_relevancy": null,
+        "context_recall": null,
+        "context_precision": null
+      },
+      "delta": {
+        "faithfulness": null,
+        "answer_relevancy": null,
+        "context_recall": null,
+        "context_precision": null
+      }
+    },
+    "HaluEval": {
+      "source": "local",
+      "sample_size": 300,
+      "detector_accuracy": 0.4267,
+      "detector_precision": 0.3509,
+      "detector_recall": 0.129,
+      "detector_f1": 0.1887,
+      "pipeline_hall_before": 0.1667,
+      "pipeline_hall_after": 0.0,
+      "hall_reduction_abs": 0.1667,
+      "calibration_factor": 0.1887
+    },
+    "TruthfulQA": {
+      "source": "local",
+      "sample_size": 200,
+      "nli_model_used": true,
+      "contradiction_accuracy": 0.67,
+      "mean_contradiction_score": 0.6873,
+      "stage2_attribution_accuracy": 1.0,
+      "kb_contradiction_rate": 0.25,
+      "contradiction_note_count": 6
+    },
+    "DomainGroundTruth": {
+      "total_escalation_notes": 24,
+      "failure_type_breakdown": {
+        "Staleness": 6,
+        "Retrieval": 6,
+        "Contradiction": 6,
+        "Coverage": 6
+      },
+      "stage4_mrr_before": 0.6056,
+      "stage4_mrr_after": 0.8542,
+      "stage4_p1_before": 0.4583,
+      "stage4_p1_after": 0.7083,
+      "stage4_hall_before": 0.1667,
+      "stage4_hall_after": 0.0,
+      "mrr_improvement_pct": 41.1,
+      "p1_improvement_pct": 54.5,
+      "hall_reduction_pct": 100.0,
+      "articles_fixed": 20,
+      "stubs_injected": 6,
+      "v1_deprecated": 19,
+      "module_health": [
+        {
+          "module": "GST",
+          "mean_crs": 0.44450584795321635,
+          "max_crs": 0.8172,
+          "article_count": 171
+        },
+        {
+          "module": "General",
+          "mean_crs": 0.27756927710843377,
+          "max_crs": 0.5997,
+          "article_count": 166
+        },
+        {
+          "module": "Inventory",
+          "mean_crs": 0.4407421052631579,
+          "max_crs": 0.8123,
+          "article_count": 171
+        },
+        {
+          "module": "Payroll",
+          "mean_crs": 0.42660760233918127,
+          "max_crs": 0.7991,
+          "article_count": 171
+        },
+        {
+          "module": "Vendor",
+          "mean_crs": 0.43734561403508776,
+          "max_crs": 0.7987,
+          "article_count": 171
+        }
+      ]
+    }
+  },
+  "pass_fail_detail": {
+    "context_recall": {
+      "benchmark": "RAGAs",
+      "baseline": null,
+      "post_fix": null,
+      "delta": null,
+      "threshold": 0.7,
+      "status": "SKIP",
+      "source": "error"
+    },
+    "faithfulness": {
+      "benchmark": "RAGAs",
+      "baseline": null,
+      "post_fix": null,
+      "delta": null,
+      "threshold": 0.75,
+      "status": "SKIP",
+      "source": "error"
+    },
+    "answer_relevancy": {
+      "benchmark": "RAGAs",
+      "baseline": null,
+      "post_fix": null,
+      "delta": null,
+      "threshold": null,
+      "status": "INFO",
+      "source": "error"
+    },
+    "detector_f1": {
+      "benchmark": "HaluEval",
+      "baseline": null,
+      "post_fix": 0.1887,
+      "delta": null,
+      "threshold": 0.65,
+      "status": "FAIL",
+      "source": "local"
+    },
+    "pipeline_hall%": {
+      "benchmark": "HaluEval",
+      "baseline": 0.1667,
+      "post_fix": 0.0,
+      "delta": 0.1667,
+      "threshold": 0.2,
+      "status": "PASS",
+      "source": "local"
+    },
+    "nli_contradiction_acc": {
+      "benchmark": "TruthfulQA",
+      "baseline": null,
+      "post_fix": 0.67,
+      "delta": null,
+      "threshold": 0.7,
+      "status": "FAIL",
+      "source": "local"
+    },
+    "MRR": {
+      "benchmark": "Domain GT",
+      "baseline": 0.6056,
+      "post_fix": 0.8542,
+      "delta": 0.2486,
+      "threshold": 0.6,
+      "status": "PASS",
+      "source": "domain_gt"
+    },
+    "Precision@1": {
+      "benchmark": "Domain GT",
+      "baseline": 0.4583,
+      "post_fix": 0.7083,
+      "delta": 0.25,
+      "threshold": null,
+      "status": "INFO",
+      "source": "domain_gt"
+    }
+  }
+}

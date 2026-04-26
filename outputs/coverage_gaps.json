@@ -1,0 +1,52 @@
+[
+  {
+    "topic_id": 0,
+    "query_count": 6600,
+    "max_article_sim": 0.6989,
+    "sample_queries": [
+      "How can I process payroll for employees?",
+      "Steps to calculate salary in payroll system",
+      "How to integrate payroll with external HR software?"
+    ]
+  },
+  {
+    "topic_id": 3,
+    "query_count": 6600,
+    "max_article_sim": 0.6591,
+    "sample_queries": [
+      "Inventory update process after new version release?",
+      "Why is my inventory not updating after stock entry?",
+      "System shows duplicate inventory values, how to fix?"
+    ]
+  },
+  {
+    "topic_id": 4,
+    "query_count": 6600,
+    "max_article_sim": 0.597,
+    "sample_queries": [
+      "Payroll process changed after update, how to use new flow?",
+      "What changed in payroll module after latest release?",
+      "Payroll calculation showing incorrect salary amount"
+    ]
+  },
+  {
+    "topic_id": 5,
+    "query_count": 6600,
+    "max_article_sim": 0.6954,
+    "sample_queries": [
+      "How to update stock quantity in inventory module?",
+      "How to add new product in inventory?",
+      "Is there a way to bulk update inventory items?"
+    ]
+  },
+  {
+    "topic_id": 2,
+    "query_count": 5400,
+    "max_article_sim": 0.7169,
+    "sample_queries": [
+      "Vendor payment workflow updated recently, what are the steps?",
+      "Vendor payment failed but transaction deducted",
+      "Vendor payment showing inconsistent status"
+    ]
+  }
+]

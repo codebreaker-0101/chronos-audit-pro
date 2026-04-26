@@ -1,0 +1,25 @@
+query_id,top1_article,top1_sim,staleness_score,contradiction_score,predicted_mode,actual_failure,correct,failure_reason
+Q5,A1,0.65,0.709,0.976,Staleness,Staleness,1,Retrieved article A1 is outdated and does not include updated GST structure
+Q10,A1,0.66,0.709,0.976,Staleness,Staleness,1,Top article A1 reflects deprecated process removed in recent changelog
+Q13,A11,0.68,0.633,0.0,Staleness,Staleness,1,Article A11 is outdated and does not reflect new payroll rules
+Q14,A6,0.67,0.621,0.0,Staleness,Staleness,1,Article A6 contains old manual inventory update process
+Q15,A16,0.66,0.677,0.0,Staleness,Staleness,1,Article A16 describes legacy vendor flow without approval system
+Q16,A1,0.64,0.709,0.976,Staleness,Staleness,1,Retrieved article contains deprecated filing method
+Q6,A6,0.64,0.621,0.0,Retrieval,Retrieval,1,Retriever returned low similarity article not matching query intent
+Q20,A6,0.65,0.621,0.0,Retrieval,Retrieval,1,Top article does not match the specific issue described in query
+Q30,A41,0.6,0.588,0.0,Retrieval,Retrieval,1,No relevant high similarity article retrieved for bulk operation
+Q32,A77,0.58,0.593,0.0,Retrieval,Retrieval,1,Retriever surfaced unrelated payroll article instead of integration guide
+Q35,A76,0.57,0.568,0.0,Retrieval,Retrieval,1,Low similarity scores indicate retrieval failure
+Q36,A75,0.58,0.849,0.0,Retrieval,Retrieval,1,Top retrieved article does not match integration intent
+Q24,A2,0.72,0.641,0.973,Contradiction,Contradiction,1,Multiple articles provide conflicting invoice formats causing ambiguity
+Q27,A11,0.72,0.633,0.0,Contradiction,Contradiction,1,Two similar payroll articles contain conflicting calculation steps
+Q28,A6,0.7,0.621,0.0,Contradiction,Contradiction,1,Duplicate inventory articles suggest different update methods
+Q29,A16,0.71,0.677,0.0,Contradiction,Contradiction,1,Conflicting vendor articles lead to inconsistent response
+Q63,A16,0.72,0.677,0.0,Contradiction,Contradiction,1,Conflicting duplicate articles caused hallucinated answer
+Q69,A1,0.71,0.709,0.976,Contradiction,Contradiction,1,Multiple similar articles provide contradictory formats
+Q33,A56,0.62,0.596,0.0,Coverage,Coverage,1,No knowledge base article exists for vendor automation feature
+Q70,A75,0.58,0.849,0.0,Coverage,Coverage,1,No relevant article found covering GST API integration
+Q71,A56,0.6,0.596,0.0,Coverage,Coverage,1,Missing documentation for auto vendor feature
+Q73,A72,0.57,0.77,0.0,Coverage,Coverage,1,No article covers predictive inventory feature
+Q74,A74,0.58,0.718,0.0,Coverage,Coverage,1,Documentation gap for vendor reminder feature
+Q75,A75,0.6,0.849,0.0,Coverage,Coverage,1,No KB article exists for ERP integration workflow

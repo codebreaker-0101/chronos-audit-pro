@@ -1,0 +1,51 @@
+{
+  "articles_in_kb_original": 80,
+  "articles_fixed": 20,
+  "stubs_injected": 6,
+  "v1_articles_deprecated": 19,
+  "mrr_before": 0.6056,
+  "p1_before": 0.4583,
+  "hall_before": 0.1667,
+  "mrr_after": 0.8542,
+  "p1_after": 0.7083,
+  "hall_after": 0.0,
+  "improvement_mrr_abs": 0.2486,
+  "improvement_p1_abs": 0.25,
+  "hallucination_reduction_abs": 0.1667,
+  "improvement_mrr_pct": 41.1,
+  "improvement_p1_pct": 54.5,
+  "hallucination_reduction_pct": 100.0,
+  "pareto_kb_pct_fixed": 25.0,
+  "all_strategies": [
+    {
+      "name": "BASELINE",
+      "mrr": 0.6056,
+      "p1": 0.4583,
+      "hall": 0.1667
+    },
+    {
+      "name": "Fix 1 | Re-ranking penalty only",
+      "mrr": 0.6958,
+      "p1": 0.5833,
+      "hall": 0.125
+    },
+    {
+      "name": "Fix 2 | Deprecate + Enrich + Stubs",
+      "mrr": 0.6924,
+      "p1": 0.5,
+      "hall": 0.0
+    },
+    {
+      "name": "Fix 3 | Fix 2 + Penalty (Combined)",
+      "mrr": 0.8542,
+      "p1": 0.7083,
+      "hall": 0.0
+    },
+    {
+      "name": "Fix 4 | Physical removal + Enrich (Best)",
+      "mrr": 0.8542,
+      "p1": 0.7083,
+      "hall": 0.0
+    }
+  ]
+}

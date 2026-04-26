@@ -1,0 +1,81 @@
+rank,article_id,title,module,version,crs,staleness_score,contradiction_score,rqs_score,action,changelog_conflict,outdated_sentence,corrected_sentence
+1,A1,GST Invoice Generation (Old Method),GST,v1.0,0.8079,0.7088,0.9764,1.0,UPDATE,v5.0,Go to Sales > Invoice.,"Go to Sales > Invoice — updated per changelog v5.0: Deprecated manual GST filing, fully automated system."
+2,A75,GST API Integration,GST,v2.0,0.6547,0.8489,0.0,1.0,CREATE,v5.0,Integrate GST with APIs.,"Integrate GST with APIs — updated per changelog v5.0: Deprecated manual GST filing, fully automated system."
+3,A2,GST Invoice Generation (New Method),GST,v2.0,0.6414,0.6408,0.973,0.6364,UPDATE,v5.0,Go to Sales > Create Invoice.,"Go to Sales > Create Invoice — updated per changelog v5.0: Deprecated manual GST filing, fully automated system."
+4,A72,Inventory Prediction,Inventory,v2.0,0.6311,0.7704,0.0,1.0,CREATE,v5.1,Predict stock demand.,Predict stock demand — updated per changelog v5.1: Predictive inventory forecasting introduced.
+5,A74,Vendor Automation,Vendor,v2.0,0.6155,0.7183,0.0,1.0,CREATE,v5.3,Automate vendor payments.,Automate vendor payments — updated per changelog v5.3: Smart vendor reminder notifications.
+6,A30,Inventory Old Tracking Method,Inventory,v1.0,0.6143,0.7143,0.0,1.0,UPDATE,v5.1,Manual tracking via sheets.,Manual tracking via sheets — updated per changelog v5.1: Predictive inventory forecasting introduced.
+7,A11,Payroll Processing (Old Method),Payroll,v1.0,0.614,0.6332,0.0,1.0,UPDATE,v5.2,Go to Payroll > Run Payroll.,Go to Payroll > Run Payroll — updated per changelog v5.2: AI-based payroll error detection.
+8,A16,Vendor Payment (Old Method),Vendor,v1.0,0.6033,0.6775,0.0,1.0,UPDATE,v5.3,Go to Vendor > Pay and confirm.,Go to Vendor > Pay and confirm — updated per changelog v5.3: Smart vendor reminder notifications.
+9,A6,Inventory Stock Update (Old),Inventory,v1.0,0.5862,0.6207,0.0,1.0,UPDATE,v5.1,Go to Inventory > Adjust.,Go to Inventory > Adjust — updated per changelog v5.1: Predictive inventory forecasting introduced.
+10,A56,Vendor Bulk Payment,Vendor,v2.0,0.5787,0.5958,0.0,1.0,CREATE,v5.3,Pay multiple vendors.,Pay multiple vendors — updated per changelog v5.3: Smart vendor reminder notifications.
+11,A77,Payroll API Integration,Payroll,v2.0,0.5779,0.593,0.0,1.0,UPDATE,v5.2,Integrate payroll systems.,Integrate payroll systems — updated per changelog v5.2: AI-based payroll error detection.
+12,A41,GST Invoice Bulk Generation,GST,v2.0,0.5765,0.5884,0.0,1.0,UPDATE,v5.0,Generate invoices in bulk.,"Generate invoices in bulk — updated per changelog v5.0: Deprecated manual GST filing, fully automated system."
+13,A76,Inventory API Integration,Inventory,v2.0,0.5705,0.5683,0.0,1.0,UPDATE,v5.1,Integrate inventory with APIs.,Integrate inventory with APIs — updated per changelog v5.1: Predictive inventory forecasting introduced.
+14,A23,GST Invoice Duplicate Guide,GST,v1.0,0.4171,0.7277,0.9941,0.0,MERGE,v5.0,Use Sales > Invoice module.,"Use Sales > Invoice module — updated per changelog v5.0: Deprecated manual GST filing, fully automated system."
+15,A7,Inventory Stock Update (New),Inventory,v2.0,0.3905,0.5431,0.9877,0.0,UPDATE,v5.1,Go to Inventory > Update Stock.,Go to Inventory > Update Stock — updated per changelog v5.1: Predictive inventory forecasting introduced.
+16,A3,GST Invoice for Services,GST,v2.0,0.3862,0.6219,0.998,0.0,UPDATE,v5.0,Navigate to Sales > Service Invoice.,"Navigate to Sales > Service Invoice — updated per changelog v5.0: Deprecated manual GST filing, fully automated system."
+17,A9,Inventory Adjustment Guide,Inventory,v1.0,0.382,0.6119,0.9923,0.0,UPDATE,v5.1,Navigate to Inventory > Adjust Stock and confirm.,Navigate to Inventory > Adjust Stock and confirm — updated per changelog v5.1: Predictive inventory forecasting introduced.
+18,A4,Edit GST Invoice,GST,v2.0,0.3787,0.599,0.9951,0.0,UPDATE,v5.0,Go to Sales > Invoice List.,"Go to Sales > Invoice List — updated per changelog v5.0: Deprecated manual GST filing, fully automated system."
+19,A24,GST Invoice Alternate Method,GST,v2.0,0.3738,0.5869,0.9888,0.0,UPDATE,v5.0,Go to Billing > Invoice Create.,"Go to Billing > Invoice Create — updated per changelog v5.0: Deprecated manual GST filing, fully automated system."
+20,A51,Payroll Bulk Processing,Payroll,v2.0,0.305,0.5724,0.0,0.3333,UPDATE,v5.2,Process payroll in bulk.,Process payroll in bulk — updated per changelog v5.2: AI-based payroll error detection.
+21,A62,Inventory Dashboard,Inventory,v2.0,0.2404,0.8013,0.0,0.0,UPDATE,v5.1,View inventory analytics.,View inventory analytics — updated per changelog v5.1: Predictive inventory forecasting introduced.
+22,A73,Payroll Automation,Payroll,v2.0,0.2269,0.7562,0.0,0.0,UPDATE,v5.2,Automate payroll tasks.,Automate payroll tasks — updated per changelog v5.2: AI-based payroll error detection.
+23,A43,GST Old Email Method,GST,v1.0,0.2181,0.7271,0.0,0.0,UPDATE,v5.0,Manual email sending.,"Manual email sending — updated per changelog v5.0: Deprecated manual GST filing, fully automated system."
+24,A35,Payroll Old Rules,Payroll,v1.0,0.2163,0.7209,0.0,0.0,UPDATE,v5.2,Uses previous tax rules.,Uses previous tax rules — updated per changelog v5.2: AI-based payroll error detection.
+25,A45,GST Template Old Version,GST,v1.0,0.2154,0.7181,0.0,0.0,UPDATE,v5.0,Old template method.,"Old template method — updated per changelog v5.0: Deprecated manual GST filing, fully automated system."
+26,A13,Generate Payslip,Payroll,v2.0,0.2126,0.7086,0.0,0.0,UPDATE,v5.2,Go to Payroll >,Go to Payroll > — updated per changelog v5.2: AI-based payroll error detection.
+27,A55,Payroll Error Handling,Payroll,v2.0,0.2111,0.7037,0.0,0.0,UPDATE,v5.2,Fix payroll errors.,Fix payroll errors — updated per changelog v5.2: AI-based payroll error detection.
+28,A20,Vendor Reconciliation,Vendor,v1.0,0.209,0.6967,0.0,0.0,UPDATE,v5.3,Match payments with invoices.,Match payments with invoices — updated per changelog v5.3: Smart vendor reminder notifications.
+29,A37,Vendor Payment Duplicate Issue,Vendor,v1.0,0.2085,0.6218,0.0,0.0,UPDATE,v5.3,Check duplicate transactions.,Check duplicate transactions — updated per changelog v5.3: Smart vendor reminder notifications.
+30,A5,Delete GST Invoice,GST,v1.0,0.2052,0.6841,0.0,0.0,UPDATE,v5.0,Select invoice and click delete option.,"Select invoice and click delete option — updated per changelog v5.0: Deprecated manual GST filing, fully automated system."
+31,A71,GST Advanced Reporting,GST,v2.0,0.2051,0.6837,0.0,0.0,UPDATE,v5.0,Advanced GST analytics.,"Advanced GST analytics — updated per changelog v5.0: Deprecated manual GST filing, fully automated system."
+32,A14,Payroll Calculation,Payroll,v1.0,0.2015,0.6716,0.0,0.0,UPDATE,v5.2,System auto calculates salary based on rules.,System auto calculates salary based on rules — updated per changelog v5.2: AI-based payroll error detection.
+33,A22,GST Report Generation,GST,v2.0,0.1964,0.6546,0.0,0.0,UPDATE,v5.0,Go to Reports > GST Report.,"Go to Reports > GST Report — updated per changelog v5.0: Deprecated manual GST filing, fully automated system."
+34,A39,Vendor Old Workflow,Vendor,v1.0,0.1942,0.6472,0.0,0.0,UPDATE,v5.3,Manual payment workflow.,Manual payment workflow — updated per changelog v5.3: Smart vendor reminder notifications.
+35,A40,Vendor Payment Approval,Vendor,v2.0,0.1937,0.6458,0.0,0.0,UPDATE,v5.3,Approve payments before processing.,Approve payments before processing — updated per changelog v5.3: Smart vendor reminder notifications.
+36,A61,GST Dashboard,GST,v2.0,0.1908,0.6361,0.0,0.0,UPDATE,v5.0,View GST analytics dashboard.,"View GST analytics dashboard — updated per changelog v5.0: Deprecated manual GST filing, fully automated system."
+37,A26,Inventory Report,Inventory,v2.0,0.1897,0.6323,0.0,0.0,UPDATE,v5.1,Go to Reports > Inventory.,Go to Reports > Inventory — updated per changelog v5.1: Predictive inventory forecasting introduced.
+38,A46,Inventory Bulk Update,Inventory,v2.0,0.1882,0.6275,0.0,0.0,UPDATE,v5.1,Update multiple items.,Update multiple items — updated per changelog v5.1: Predictive inventory forecasting introduced.
+39,A42,GST Invoice Email Sending,GST,v2.0,0.1838,0.6127,0.0,0.0,UPDATE,v5.0,Send invoice via email.,"Send invoice via email — updated per changelog v5.0: Deprecated manual GST filing, fully automated system."
+40,A28,Inventory Tracking,Inventory,v2.0,0.1837,0.6124,0.0,0.0,UPDATE,v5.1,Track stock movements.,Track stock movements — updated per changelog v5.1: Predictive inventory forecasting introduced.
+41,A60,Vendor Error Handling,Vendor,v2.0,0.1834,0.6114,0.0,0.0,UPDATE,v5.3,Fix vendor issues.,Fix vendor issues — updated per changelog v5.3: Smart vendor reminder notifications.
+42,A49,Inventory Old Import Method,Inventory,v1.0,0.1825,0.6084,0.0,0.0,UPDATE,v5.1,Manual entry only.,Manual entry only — updated per changelog v5.1: Predictive inventory forecasting introduced.
+43,A15,Payroll Tax Update,Payroll,v2.0,0.181,0.6033,0.0,0.0,UPDATE,v5.2,New tax slabs applied automatically.,New tax slabs applied automatically — updated per changelog v5.2: AI-based payroll error detection.
+44,A32,Payroll Duplicate Calculation Issue,Payroll,v1.0,0.1795,0.5984,0.0,0.0,UPDATE,v5.2,Check duplicate entries.,Check duplicate entries — updated per changelog v5.2: AI-based payroll error detection.
+45,A78,Vendor API Integration,Vendor,v2.0,0.1779,0.5931,0.0,0.0,UPDATE,v5.3,Integrate vendor systems.,Integrate vendor systems — updated per changelog v5.3: Smart vendor reminder notifications.
+46,A54,Payroll Old Export Method,Payroll,v1.0,0.1767,0.5889,0.0,0.0,UPDATE,v5.2,Manual export.,Manual export — updated per changelog v5.2: AI-based payroll error detection.
+47,A34,Payroll UI Update,Payroll,v2.0,0.1759,0.5863,0.0,0.0,UPDATE,v5.2,New interface for payroll.,New interface for payroll — updated per changelog v5.2: AI-based payroll error detection.
+48,A27,Inventory Duplicate Entry Fix,Inventory,v1.0,0.1756,0.5852,0.0,0.0,UPDATE,v5.1,Remove duplicate entries manually.,Remove duplicate entries manually — updated per changelog v5.1: Predictive inventory forecasting introduced.
+49,A21,GST Rate Update,GST,v2.0,0.1744,0.5812,0.0,0.0,UPDATE,v5.0,Update GST rate in product settings.,"Update GST rate in product settings — updated per changelog v5.0: Deprecated manual GST filing, fully automated system."
+50,A25,GST Invoice Correction,GST,v2.0,0.1702,0.5673,0.0,0.0,UPDATE,v5.0,Edit invoice and resubmit.,"Edit invoice and resubmit — updated per changelog v5.0: Deprecated manual GST filing, fully automated system."
+51,A47,Inventory Import CSV,Inventory,v2.0,0.1702,0.5672,0.0,0.0,UPDATE,v5.1,Import items via CSV.,Import items via CSV — updated per changelog v5.1: Predictive inventory forecasting introduced.
+52,A12,Payroll Processing (New Method),Payroll,v2.0,0.1689,0.5631,0.0,0.0,UPDATE,v5.2,Go to Payroll > Process Payroll.,Go to Payroll > Process Payroll — updated per changelog v5.2: AI-based payroll error detection.
+53,A63,Payroll Dashboard,Payroll,v2.0,0.1688,0.5626,0.0,0.0,UPDATE,v5.2,View payroll analytics.,View payroll analytics — updated per changelog v5.2: AI-based payroll error detection.
+54,A33,Payroll Salary Fix,Payroll,v2.0,0.1682,0.5608,0.0,0.0,UPDATE,v5.2,Correct salary manually.,Correct salary manually — updated per changelog v5.2: AI-based payroll error detection.
+55,A17,Vendor Payment (New Method),Vendor,v2.0,0.1678,0.5594,0.0,0.0,UPDATE,v5.3,Go to Finance > Vendor Payment and process via bank.,Go to Finance > Vendor Payment and process via bank — updated per changelog v5.3: Smart vendor reminder notifications.
+56,A64,Vendor Dashboard,Vendor,v2.0,0.1673,0.5578,0.0,0.0,UPDATE,v5.3,View vendor analytics.,View vendor analytics — updated per changelog v5.3: Smart vendor reminder notifications.
+57,A38,Vendor Payment API Integration,Vendor,v2.0,0.1663,0.5545,0.0,0.0,UPDATE,v5.3,API support for payments.,API support for payments — updated per changelog v5.3: Smart vendor reminder notifications.
+58,A52,Payroll CSV Upload,Payroll,v2.0,0.1652,0.5508,0.0,0.0,UPDATE,v5.2,Upload payroll data.,Upload payroll data — updated per changelog v5.2: AI-based payroll error detection.
+59,A44,GST Template Customization,GST,v2.0,0.1651,0.5505,0.0,0.0,UPDATE,v5.0,Customize invoice template.,"Customize invoice template — updated per changelog v5.0: Deprecated manual GST filing, fully automated system."
+60,A31,Payroll Report,Payroll,v2.0,0.1637,0.5457,0.0,0.0,UPDATE,v5.2,Generate payroll reports monthly.,Generate payroll reports monthly — updated per changelog v5.2: AI-based payroll error detection.
+61,A18,Vendor Payment History,Vendor,v2.0,0.1632,0.5439,0.0,0.0,UPDATE,v5.3,Go to Vendor > Transactions.,Go to Vendor > Transactions — updated per changelog v5.3: Smart vendor reminder notifications.
+62,A10,Inventory Stock Check,Inventory,v2.0,0.1627,0.5425,0.0,0.0,UPDATE,v5.1,Go to Inventory > View Stock.,Go to Inventory > View Stock — updated per changelog v5.1: Predictive inventory forecasting introduced.
+63,A58,Vendor Export,Vendor,v2.0,0.1596,0.532,0.0,0.0,UPDATE,v5.3,Export vendor data.,Export vendor data — updated per changelog v5.3: Smart vendor reminder notifications.
+64,A19,Add Vendor,Vendor,v2.0,0.1594,0.5314,0.0,0.0,UPDATE,v5.3,Go to Vendor >,Go to Vendor > — updated per changelog v5.3: Smart vendor reminder notifications.
+65,A50,Inventory Data Cleanup,Inventory,v2.0,0.1573,0.5243,0.0,0.0,UPDATE,v5.1,Remove invalid entries.,Remove invalid entries — updated per changelog v5.1: Predictive inventory forecasting introduced.
+66,A59,Vendor Old Export Method,Vendor,v1.0,0.1571,0.5237,0.0,0.0,UPDATE,v5.3,Manual export only.,Manual export only — updated per changelog v5.3: Smart vendor reminder notifications.
+67,A48,Inventory Export Data,Inventory,v2.0,0.1564,0.5214,0.0,0.0,UPDATE,v5.1,Export stock data.,Export stock data — updated per changelog v5.1: Predictive inventory forecasting introduced.
+68,A53,Payroll Export,Payroll,v2.0,0.1513,0.5044,0.0,0.0,UPDATE,v5.2,Export payroll data.,Export payroll data — updated per changelog v5.2: AI-based payroll error detection.
+69,A8,Add New Product,Inventory,v2.0,0.1496,0.4988,0.0,0.0,UPDATE,v5.1,Go to Inventory > Add Product and save.,Go to Inventory > Add Product and save — updated per changelog v5.1: Predictive inventory forecasting introduced.
+70,A29,Inventory Low Stock Alert,Inventory,v2.0,0.1496,0.4987,0.0,0.0,UPDATE,v5.1,System alerts when stock is low.,System alerts when stock is low — updated per changelog v5.1: Predictive inventory forecasting introduced.
+71,A36,Vendor Payment Report,Vendor,v2.0,0.1478,0.4926,0.0,0.0,UPDATE,v5.3,View payment reports.,View payment reports — updated per changelog v5.3: Smart vendor reminder notifications.
+72,A57,Vendor CSV Upload,Vendor,v2.0,0.1369,0.4565,0.0,0.0,UPDATE,v5.3,Upload vendor data.,Upload vendor data — updated per changelog v5.3: Smart vendor reminder notifications.
+73,A79,System Notifications,General,v2.0,0.0,0.0,0.0,0.0,MONITOR,—,—,—
+74,A66,User Management,General,v2.0,0.0,0.0,0.0,0.0,MONITOR,—,—,—
+75,A70,System Logs,General,v2.0,0.0,0.0,0.0,0.0,MONITOR,—,—,—
+76,A69,Restore Data,General,v2.0,0.0,0.0,0.0,0.0,MONITOR,—,—,—
+77,A68,Backup System,General,v2.0,0.0,0.0,0.0,0.0,MONITOR,—,—,—
+78,A67,Access Control,General,v2.0,0.0,0.0,0.0,0.0,MONITOR,—,—,—
+79,A65,System Settings,General,v2.0,0.0,0.0,0.0,0.0,MONITOR,—,—,—
+80,A80,Audit Logs,General,v2.0,0.0,0.0,0.0,0.0,MONITOR,—,—,—
