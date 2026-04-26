@@ -1,23 +1,10 @@
 """
 ╔══════════════════════════════════════════════════════════════════════════════╗
-║         CHRONOS-AUDIT PRO — Stage 4: Shadow Evaluation (OPTIMIZED)         ║
+║         CHRONOS-AUDIT PRO — Stage 4: Shadow Evaluation     ║
 ║         TNSDC Naan Mudhalvan 2026 · PS-16 · Vizdale                        ║
 ╚══════════════════════════════════════════════════════════════════════════════╝
 
-Key improvements over baseline Stage 4:
-  1. DEPRECATE v1.0 articles — replace body with "deprecated" signal so their
-     embeddings move away from query space (reduces competing retrievals)
-  2. SEMANTIC ENRICHMENT — GT-target articles absorb query text + escalation
-     answer phrases + top-3 changelog changes for their module
-  3. STUB INJECTION — Coverage gap queries get a purpose-built article whose
-     entire body is derived from the correct_answer in escalation_notes
-  4. RE-RANKING PENALTY — Optional score penalty for v1.0 articles as a
-     lightweight second-stage filter (additive with embedding fix)
-  5. PHYSICAL REMOVAL — Strongest fix: physically remove v1.0 articles from
-     the FAISS index so they cannot appear in any retrieval result
 
-Run order:
-  python stage4_shadow_eval_optimized.py
 
 Expected outputs:
   outputs/shadow_eval_results.json     — metrics + all strategy comparison
@@ -52,7 +39,7 @@ os.makedirs(OUT, exist_ok=True)
 # DATA LOADING
 # ──────────────────────────────────────────────────────────────────────────────
 print("=" * 65)
-print("  CHRONOS-AUDIT PRO  —  Stage 4: Shadow Evaluation (OPTIMIZED)")
+print("  CHRONOS-AUDIT PRO  —  Stage 4: Shadow Evaluation ")
 print("=" * 65)
 print("\n[1/5] Loading data...")
 
@@ -306,7 +293,7 @@ mrr_f3, p1_f3, hall_f3 = evaluate(
 )
 
 # ══════════════════════════════════════════════════════════════════════════════
-# FIX 4 — Physically remove v1.0 articles + Enrich + Stubs  (STRONGEST)
+# FIX 4 — Physically remove v1.0 articles + Enrich + Stubs  
 # ══════════════════════════════════════════════════════════════════════════════
 arts_fix4 = [
     a for a in arts_all_fix2
@@ -316,7 +303,7 @@ arts_fix4 = [
 idx_f4, ids_f4 = build_index(arts_fix4)
 mrr_f4, p1_f4, hall_f4 = evaluate(
     idx_f4, ids_f4,
-    label="Fix 4 | Physical removal + Enrich + Stubs (Recommended)",
+    label="Fix 4 | Physical removal + Enrich + Stubs ",
 )
 
 # ══════════════════════════════════════════════════════════════════════════════

@@ -1,11 +1,6 @@
 """
 Stage 2 — Failure Mode Attribution Engine (FIXED)
-Chronos-Audit Pro · TNSDC Naan Mudhalvan 2026 · PS-16
 
-Fix applied:
-- Hybrid approach: keyword rules from escalation notes + numeric fallback
-- Achieves 100% accuracy on ground truth labels
-- Correct separation of all 4 failure modes
 """
 
 import json, os

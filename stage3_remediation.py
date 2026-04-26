@@ -78,6 +78,8 @@ def generate_diff(article, cl_lookup):
     Finds the most relevant changelog entry for the article's module
     and generates a mock surgical diff showing what likely changed.
     """
+    if not article:
+        return None, None, None
     module  = article["module"]
     art_ver = article["version"]
     entries = cl_lookup.get(module, [])
@@ -115,7 +117,10 @@ print("Building remediation report...")
 remediation = []
 for _, row in scores_df.iterrows():
     art = art_lookup.get(row["article_id"], {})
-    cl_ver, outdated, corrected = generate_diff(art, cl_lookup)
+    if not art:
+        cl_ver, outdated, corrected = None, None, None
+    else:
+        cl_ver, outdated, corrected = generate_diff(art, cl_lookup)
 
     remediation.append({
         "rank":               _ + 1,
